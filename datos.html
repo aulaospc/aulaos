@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tus datos seguros</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<!-- Texto de los capítulos 3 y 46 a 48 del manual -->
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="">AulaOS</a>
+    <nav aria-label="Secciones del sitio">
+      <a href="index.html#perfiles">Perfiles</a>
+      <a href="datos.html" aria-current="page">Tus datos</a>
+      <a href="equipo.html">En equipo</a>
+      <a href="instalar.html">Instalar</a>
+      <a href="manual.html">Manual</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a class="nav-cta" href="solicitar.html">Solicitar AulaOS</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band pg-hero">
+  <div class="in pg-top">
+    <div>
+      <h1>Tus datos seguros</h1>
+      <p class="lead">Notas, observaciones, PIAR, actas y datos del personal son información reservada. AulaOS la guarda en tu computador, la protege con Windows Hello y hace copias solo. Lo que falta depende de ti: una copia fuera del equipo.</p>
+    </div>
+    <div class="req"><span><a href="#donde">Dónde viven</a></span><span><a href="#hello">Windows Hello</a></span><span><a href="#nada-se-borra">Nada se borra</a></span><span><a href="#copias">Copias</a></span><span><a href="#otro-equipo">Otro computador</a></span><span><a href="#rescate">Rescate</a></span></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+
+    <div class="sec" id="donde">
+      <h2>Tus datos viven en tu computador</h2>
+      <p>Cada programa guarda sus datos en su propia carpeta, dentro de tu usuario de Windows, por ejemplo <span class="mono">C:\Users\tu usuario\AulaOS Rector</span>. Ningún programa entra en los datos de otro, y si dos personas comparten un computador, cada una tiene los suyos. AulaOS no sube nada a internet; solo AulaOS Docente ofrece, si tú la eliges, una copia en tu propia nube.</p>
+      <div class="box cuidado"><b>Activa el cifrado de Windows</b>AulaOS no cifra sus archivos. Activa el cifrado del dispositivo o BitLocker en Windows, y usa una memoria USB cifrada para tus copias: llevan información de estudiantes.</div>
+    </div>
+
+    <div class="sec" id="hello">
+      <h2>Windows Hello confirma que eres tú</h2>
+      <p>Tu PIN, tu huella o tu rostro: AulaOS nunca los ve, Windows solo le contesta si eres el dueño de la cuenta.</p>
+      <div class="tbl"><table>
+        <thead><tr><th>Programa</th><th>Te lo pide…</th><th>Se bloquea solo…</th></tr></thead>
+        <tbody>
+          <tr><td>Coordinador, Psicorientación y Rector</td><td>Cada vez que abres el programa. Coordinador y Psicorientación permiten apagarlo en Ajustes.</td><td>A los 5 minutos sin usarlo, al minimizar la ventana, al bloquear Windows y al suspender el computador.</td></tr>
+          <tr><td>Docente</td><td>Para entrar a Dirección de grupo y Observador.</td><td>Al minimizar AulaOS, al bloquear Windows y al suspender el computador. También con «Bloquear ahora».</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+
+    <div class="sec" id="nada-se-borra">
+      <h2>Nada se borra por accidente</h2>
+      <p>Un programa de gestión escolar es un archivo: lo que pasó tiene que poder consultarse después, incluso si fue un error. Por eso AulaOS casi nunca borra; marca.</p>
+      <div class="cols c3">
+        <div class="card"><h3>Retirar</h3><p>Para las personas: estudiantes, docentes, integrantes. Quedan con su fecha y su historial, y se pueden reactivar.</p></div>
+        <div class="card"><h3>Anular</h3><p>Para los registros: reportes, ausencias, casos, actas. Se pide el motivo; deja de contar en los informes y se conserva.</p></div>
+        <div class="card"><h3>Papelera</h3><p>Para los documentos. Lo que va a la Papelera se puede sacar; solo «Eliminar para siempre…» borra de verdad, y pregunta antes.</p></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="band alt" id="copias">
+  <div class="in">
+    <div class="sec">
+      <h2>Tres lugares para tus copias</h2>
+      <p>Si el computador se daña, se pierde o se lo roban, se pierde todo lo que solo estaba allí.</p>
+      <div class="cols c3">
+        <div class="card" style="--c:#6b7486"><h3>1. En este equipo</h3><p>Las hace el programa solo, cada día y antes de los cambios importantes. Se pierden con el equipo.</p></div>
+        <div class="card" style="--c:#13306B"><h3>2. Fuera del equipo</h3><p>En una memoria USB o un disco externo cifrado, guardado en otro lugar. Es la más importante, y depende de ti.</p></div>
+        <div class="card" style="--c:var(--doc)"><h3>3. En la nube</h3><p>Solo en AulaOS Docente, y opcional: una carpeta de OneDrive, Google Drive u otra.</p></div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h2>Las copias de cada programa</h2>
+      <div class="tbl"><table>
+        <thead><tr><th></th><th>Docente</th><th>Coordinador, Psicorientación y Rector</th></tr></thead>
+        <tbody>
+          <tr><td>Copia automática</td><td>Cada día, y antes de cada cambio importante</td><td>Una al día, al desbloquear el programa, y antes de cambios grandes (importar, restaurar, actualizar…)</td></tr>
+          <tr><td>Cuántas guarda en el equipo</td><td>Las 30 copias diarias más recientes</td><td>Las 14 más recientes</td></tr>
+          <tr><td>Copia fuera del equipo</td><td>Automática en la carpeta elegida, con las 10 más recientes</td><td>A mano, con «Guardar copia de seguridad…»; el programa comprueba que quedó bien</td></tr>
+          <tr><td>Copia en la nube</td><td>Sí, opcional</td><td>No</td></tr>
+          <tr><td>Qué lleva</td><td>Los datos del programa</td><td>La base de datos, el perfil y los documentos y soportes adjuntos</td></tr>
+        </tbody>
+      </table></div>
+      <div class="box nota"><b>Cada programa, sus copias</b>Una copia de AulaOS Docente no se restaura en el Coordinador, ni al revés. Y cada vez que instalas una versión nueva, el programa guarda una copia «Antes de actualizar».</div>
+    </div>
+
+    <div class="sec">
+      <h2>Una rutina sencilla</h2>
+      <div class="tbl"><table>
+        <tbody>
+          <tr><td>Cada día</td><td>Nada: el programa hace su copia solo.</td></tr>
+          <tr><td>Cada semana</td><td>Conecta tu memoria USB. En Docente la copia se guarda sola; en los otros tres, pulsa «Guardar copia de seguridad…».</td></tr>
+          <tr><td>Antes de algo grande</td><td>Una copia a mano antes de importar listas, rehacer un horario o empezar un año escolar.</td></tr>
+          <tr><td>Cada mes</td><td>Pulsa «Comprobar copia» en una copia de tu memoria, para saber que sirve.</td></tr>
+          <tr><td>Al cerrar el año</td><td>Guarda una copia de fin de año en un lugar aparte y no la borres.</td></tr>
+        </tbody>
+      </table></div>
+      <div class="box norma"><b>Lo que dice la norma</b>La Ley 1581 de 2012 pide tratar los datos personales con medidas de seguridad que eviten su pérdida, consulta o uso no autorizado. Una copia cifrada y bien guardada es una de esas medidas.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+
+    <div class="sec" id="otro-equipo">
+      <h2>Restaurar en otro computador</h2>
+      <div class="cols">
+        <div>
+          <h3>En el computador viejo</h3>
+          <ol class="seven" style="margin-top:14px">
+            <li><div><b>Haz una copia fresca</b><span>En tu memoria USB: «Guardar copia de seguridad…», o «Copiar ahora» en Docente.</span></div></li>
+            <li><div><b>Compruébala</b><span>Con «Comprobar copia» en Coordinador, Psicorientación y Rector.</span></div></li>
+          </ol>
+        </div>
+        <div>
+          <h3>En el computador nuevo</h3>
+          <ol class="seven" style="margin-top:14px">
+            <li><div><b>Instala el mismo perfil</b><span>La misma versión o una más nueva: una más vieja no abre una copia más nueva.</span></div></li>
+            <li><div><b>Configura Windows Hello</b><span>El programa lo pide al abrir.</span></div></li>
+            <li><div><b>Restaura</b><span>Ajustes › Copias de seguridad › «Restaurar otra copia…». El programa guarda antes lo que hay, restaura y se abre solo con tus datos.</span></div></li>
+          </ol>
+        </div>
+      </div>
+      <div class="box importante"><b>Nunca copies carpetas a mano</b>No pases la carpeta de datos de un computador a otro arrastrándola: usa siempre una copia y restáurala. Y si el computador viejo va a pasar a otra persona, desinstala el programa y borra su carpeta de datos y sus copias.</div>
+    </div>
+
+    <div class="sec" id="rescate">
+      <h2>Si un programa no abre tus datos</h2>
+      <p>Casi nunca pasa. Si ocurre, AulaOS Docente muestra un aviso rojo y deja recuperar una copia desde esa misma pantalla. En Coordinador, Psicorientación y Rector, la copia se rescata a mano en nueve pasos que solo cambian nombres y copian archivos, sin borrar nada. El capítulo 48 del <a href="manual.html">manual</a> los explica uno por uno.</p>
+      <div class="box nota"><b>Anótalo hoy</b>Escribe en un papel el nombre de tu carpeta de datos y dónde guardas tu memoria USB con las copias. El día que lo necesites, el programa quizá no abra para decírtelo.</div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="band">
+  <div class="in">
+    <div class="ft">
+      <div><b>AulaOS para Windows</b><p>Creado por el Ing. Robert Carlos Martínez para los colegios de Colombia.</p></div>
+      <div><b>Programas</b><a href="docente.html">Docente</a><a href="coordinador.html">Coordinador</a><a href="psicorientacion.html">Psicorientación</a><a href="rector.html">Rector</a></div>
+      <div><b>Ayuda</b><a href="solicitar.html">Solicitar AulaOS</a><a href="instalar.html">Instalar</a><a href="manual.html">Manual</a><a href="preguntas.html">Preguntas</a><a href="datos.html">Tus datos</a><a href="equipo.html">En equipo</a></div>
+    </div>
+    <p class="sample">Las capturas son de los programas reales, con datos inventados.</p>
+  </div>
+</footer>
+
+</body>
+</html>

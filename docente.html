@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AulaOS Docente</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<!-- Plantilla de página de perfil. Para otro perfil: cambiar --c del <body>, el texto, las capturas
+     y cuál pestaña de .rail lleva aria-current. Todo el texto sale de la Parte II del manual. -->
+</head>
+<body style="--c:var(--doc)">
+
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="">AulaOS</a>
+    <nav aria-label="Secciones del sitio">
+      <a href="index.html#perfiles" aria-current="page">Perfiles</a>
+      <a href="datos.html">Tus datos</a>
+      <a href="equipo.html">En equipo</a>
+      <a href="instalar.html">Instalar</a>
+      <a href="manual.html">Manual</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a class="nav-cta" href="solicitar.html">Solicitar AulaOS</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band p-hero" id="inicio">
+  <div class="in">
+    <div class="p-top">
+      <div>
+        <h1>AulaOS Docente</h1>
+        <p class="tag">Tu cuaderno del docente, en el computador</p>
+        <p class="lead">Tus cursos, tu horario, la asistencia, las notas, el plan de clases y tus documentos, en un solo lugar. Todo se guarda en tu computador, funciona sin internet y se respalda solo cada día.</p>
+        <div class="cta">
+          <a class="btn main" href="solicitar.html">Solicitar AulaOS</a>
+          <a class="btn ghost" href="#empezar">Cómo empezar</a>
+        </div>
+        <p class="note">Para el docente de aula, también si eres director de grupo.</p>
+      </div>
+      <div class="p-facts" aria-label="AulaOS Docente en cifras">
+        <div><b>1.7</b><span>versión actual</span></div>
+        <div><b>7 pasos</b><span>para dejarlo listo</span></div>
+        <div><b>0</b><span>conexiones a internet para trabajar</span></div>
+        <div><b>1 al día</b><span>copia de seguridad automática</span></div>
+      </div>
+    </div>
+    <div class="p-stage">
+      <div class="p-win"><img src="img/docente-inicio.png" alt="Inicio de AulaOS Docente: las tarjetas de grupos, próxima clase, asistencia acumulada y clases de hoy, el horario del día y los próximos eventos"></div>
+      <nav class="rail" aria-label="Los cuatro programas">
+        <a class="tab" style="--c:var(--doc)" href="docente.html" aria-current="page">Docente<small>versión 1.7</small></a>
+        <a class="tab" style="--c:var(--coo)" href="coordinador.html">Coordinador<small>versión 1.3</small></a>
+        <a class="tab" style="--c:var(--psi)" href="psicorientacion.html">Psicorientación<small>versión 1.0.4</small></a>
+        <a class="tab" style="--c:var(--rec)" href="rector.html">Rector<small>versión 1.0</small></a>
+      </nav>
+    </div>
+  </div>
+</section>
+
+<div class="secnav" aria-label="En esta página">
+  <div class="in">
+    <a href="#empezar">Empezar</a>
+    <a href="#horario">Horario</a>
+    <a href="#asistencia">Asistencia</a>
+    <a href="#notas">Notas y Nivelación</a>
+    <a href="#planeador">Planeador</a>
+    <a href="#direccion">Dirección de grupo</a>
+    <a href="#documentos">Documentos</a>
+    <a href="#autoevaluacion">Autoevaluación</a>
+    <a href="#copias">Copias</a>
+  </div>
+</div>
+
+<section class="band" id="ideas">
+  <div class="in">
+    <h2>Tres ideas que recorren todo el programa</h2>
+    <div class="ideas">
+      <div><h3>Todo parte de tus cursos</h3><p>Los cursos, las franjas y el horario son la base: la asistencia, las notas y el planeador salen de ellos.</p></div>
+      <div><h3>Se guarda solo</h3><p>Cada marca y cada nota se guardan al momento. No hay botón de guardar que olvidar.</p></div>
+      <div><h3>Un año, un cuaderno</h3><p>Cada año escolar tiene sus cursos y sus datos, y los años anteriores se siguen consultando.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="empezar" style="background:var(--panel)">
+  <div class="in">
+    <h2>Listo en siete pasos</h2>
+    <p class="lead">La primera vez te recibe un asistente. Cada paso se guarda al momento, así que no pierdes nada si lo cierras a la mitad.</p>
+    <div class="start">
+      <ol class="seven">
+        <li><div><b>Bienvenida</b><span>Pulsa «Empezar», o trae una copia de AulaOS que ya tengas.</span></div></li>
+        <li><div><b>Tu perfil</b><span>Tu nombre y el de tu colegio.</span></div></li>
+        <li><div><b>El año escolar</b><span>El año en que vas a trabajar.</span></div></li>
+        <li><div><b>Tus cursos</b><span>Los grupos a los que dictas clase, con su salón. La lista de estudiantes se importa desde Excel.</span></div></li>
+        <li><div><b>Tus franjas horarias</b><span>Las horas de clase y los descansos de la jornada.</span></div></li>
+        <li><div><b>Tu horario semanal</b><span>Qué clase tienes cada día y a qué hora.</span></div></li>
+        <li><div><b>Resumen</b><span>Revisas lo que hiciste y entras al programa.</span></div></li>
+      </ol>
+      <img class="shot" src="img/docente-primeros-pasos.png" alt="El asistente de configuración inicial de AulaOS Docente en el paso 1 de 7">
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+
+    <article class="feat" id="horario">
+      <div class="txt">
+        <p class="kick">Horario semanal</p>
+        <h2>El horario es el reloj del programa</h2>
+        <p class="lead">Dice qué clase tienes en cada momento. De él salen la asistencia, las notas y el planeador.</p>
+        <ul>
+          <li>Franjas de la jornada con un clic: «Usar el horario del colegio».</li>
+          <li>Novedades de clase y días con horario ajustado, sin tocar el horario base.</li>
+          <li>Eventos, reuniones y semanas institucionales con su agenda.</li>
+          <li>Un aviso de Windows minutos antes de cada clase, aunque AulaOS esté cerrado.</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/docente-horario.png" alt="Horario semanal del 16 al 20 de noviembre de 2026 con la clase en curso marcada" loading="lazy">
+    </article>
+
+    <article class="feat flip" id="asistencia">
+      <div class="txt">
+        <p class="kick">Asistencia</p>
+        <h2>La asistencia de una clase, en menos de un minuto</h2>
+        <ul>
+          <li>Cuatro marcas: Presente, Ausente, Llegó tarde y Con excusa, con observación por estudiante.</li>
+          <li>«Marcar todos presentes» completa solo a quienes faltan por marcar.</li>
+          <li>El resumen del curso pone en rojo a quien llega al 80 % de inasistencia.</li>
+          <li>Se exporta a Excel.</li>
+        </ul>
+        <div class="norma"><b>Lo que dice la norma</b>El Decreto 1290 de 2009 deja a cada institución sus criterios de promoción. El resumen te ayuda a ver a tiempo a quien se acerca al límite de tu SIEE.</div>
+      </div>
+      <img class="shot" src="img/docente-asistencia.png" alt="Asistencia de 7°-02 con los cuatro estados de cada estudiante" loading="lazy">
+    </article>
+
+    <article class="feat" id="notas">
+      <div class="txt">
+        <p class="kick">Notas y Nivelación</p>
+        <h2>Defines las actividades una vez y la definitiva se calcula sola</h2>
+        <ul>
+          <li>Periodos y actividades con su porcentaje; «Copiar de otro periodo…» evita empezar de cero.</li>
+          <li>Escala Bajo, Básico, Alto y Superior, con 3,0 como nota mínima de aprobación.</li>
+          <li>PMI, Consolidado del curso e importar o exportar notas en Excel.</li>
+          <li>Nivelación: la nota Niv, de 1,0 a 3,0, reemplaza la definitiva del último periodo.</li>
+        </ul>
+        <div class="norma"><b>Lo que dice la norma</b>El Decreto 1290 de 2009 define la escala nacional de desempeño y pide a cada institución su equivalencia en el SIEE.</div>
+      </div>
+      <div class="pair">
+        <img class="shot" src="img/docente-notas.png" alt="Planilla de notas de Tecnología e Informática de 6°-01 en el periodo 2" loading="lazy">
+      </div>
+    </article>
+
+    <article class="feat flip" id="planeador">
+      <div class="txt">
+        <p class="kick">Planeador de clases</p>
+        <h2>Cada clase con su tema, y sabes por dónde seguir</h2>
+        <ul>
+          <li>Al crear una clase, el programa sugiere las fechas según tu horario.</li>
+          <li>Cinco estados: Pendiente, Dada, Incompleta, Pospuesta y No realizada.</li>
+          <li>Seguimiento de lo que se desarrolló y de lo que quedó pendiente.</li>
+          <li>Recuperaciones unidas a la clase original, y la barra de avance del periodo.</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/docente-planeador.png" alt="Planeador de Tecnología e Informática de 6°-01 con el avance del periodo 3" loading="lazy">
+    </article>
+
+    <article class="feat" id="direccion">
+      <div class="txt">
+        <p class="kick">Dirección de grupo y Observador</p>
+        <h2>El observador de tus estudiantes, protegido con Windows Hello</h2>
+        <ul>
+          <li>Anotaciones de siete tipos, con acción o compromiso y seguimiento con fecha.</li>
+          <li>Los datos del acudiente y los seguimientos pendientes de cada estudiante.</li>
+          <li>Se vuelve a bloquear al minimizar, al bloquear Windows o con «Bloquear ahora».</li>
+          <li>Se exporta a Excel o se imprime desde el navegador.</li>
+        </ul>
+        <div class="norma"><b>Lo que dice la norma</b>La Ley 1581 de 2012 da especial protección a los datos de niños, niñas y adolescentes. Por eso esta sección pide tu PIN, huella o rostro.</div>
+      </div>
+      <img class="shot" src="img/docente-direccion.png" alt="Dirección de grupo de 9°-01 con las anotaciones de todo el grupo" loading="lazy">
+    </article>
+
+    <article class="feat flip" id="documentos">
+      <div class="txt">
+        <p class="kick">Documentos</p>
+        <h2>Tus planes, guías y talleres, a un clic de cada clase</h2>
+        <ul>
+          <li>Tres grupos: documentos generales, de área y de clases.</li>
+          <li>«Organizar por curso y materia…» crea las carpetas según tu horario.</li>
+          <li>Al agregar un archivo, el original no se mueve: AulaOS guarda una copia.</li>
+          <li>Lo que borras va a una Papelera de la que se puede sacar.</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/docente-documentos.png" alt="Documentos generales con tres archivos de ejemplo y su vista previa" loading="lazy">
+    </article>
+
+    <article class="feat" id="autoevaluacion">
+      <div class="txt">
+        <p class="kick">Autoevaluación</p>
+        <h2>Tu parte de la autoevaluación institucional, lista para el Excel del colegio</h2>
+        <ul>
+          <li>Eliges tu parte: un área completa o solo algunos procesos.</li>
+          <li>Cada componente se valora de 1 a 4, con evidencias y ejemplos al lado.</li>
+          <li>«Llenar el Excel del colegio» deja una copia llena; el original no se cambia.</li>
+          <li>Es opcional: se enciende o se oculta en Ajustes sin borrar nada.</li>
+        </ul>
+        <div class="norma"><b>Lo que dice la norma</b>La Guía 34 del Ministerio de Educación Nacional (2008) propone autoevaluarse cada año con cuatro niveles: Existencia, Pertinencia, Apropiación y Mejoramiento continuo.</div>
+      </div>
+      <img class="shot" src="img/docente-autoevaluacion.png" alt="Autoevaluación con el componente Planeación para el aprendizaje en el nivel 3" loading="lazy">
+    </article>
+
+    <article class="feat flip" id="copias">
+      <div class="txt">
+        <p class="kick">Copias de seguridad</p>
+        <h2>Una copia cada día, y otra antes de cada cambio importante</h2>
+        <ul>
+          <li>Antes de quitar un curso, importar notas o borrar un año, AulaOS guarda una copia. Si esa copia falla, el cambio no se hace.</li>
+          <li>Copia fuera del equipo en una memoria USB, con las 10 más recientes.</li>
+          <li>Si pasan muchos días sin esa copia, Inicio te lo recuerda.</li>
+          <li>Restauras desde la lista, o desde una memoria en un computador nuevo.</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/docente-copias.png" alt="La pestaña Copias de seguridad de Ajustes con la lista de copias" loading="lazy">
+    </article>
+
+  </div>
+</section>
+
+<section class="band close">
+  <div class="in cl">
+    <div>
+      <h2>Empieza con AulaOS Docente</h2>
+      <p class="lead">Solicita AulaOS dejando tu correo y, con el instalador único, elige «AulaOS Docente». El manual lo explica todo, paso a paso, en su Parte II.</p>
+      <div class="req" style="color:#fff"><span>Windows 10 (1809) o Windows 11</span><span>64 bits</span><span>Unos 260 MB</span><span>Sin permisos de administrador</span></div>
+    </div>
+    <div class="cta" style="margin-top:0">
+      <a class="btn main" href="solicitar.html">Solicitar AulaOS</a>
+      <a class="btn ghost" href="manual.html">Leer el manual</a>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>Los otros programas</h2>
+    <div class="others">
+      <a class="other" style="--c:var(--coo)" href="coordinador.html"><b>Coordinador</b><span>Para coordinar a tus docentes, los horarios y las ausencias.</span></a>
+      <a class="other" style="--c:var(--psi)" href="psicorientacion.html"><b>Psicorientación</b><span>Para acompañar y hacer seguimiento a los estudiantes.</span></a>
+      <a class="other" style="--c:var(--rec)" href="rector.html"><b>Rector</b><span>Para dirigir la institución, su gobierno escolar y el Fondo.</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="in">
+    <div class="ft">
+      <div><b>AulaOS para Windows</b><p>Creado por el Ing. Robert Carlos Martínez para los colegios de Colombia.</p></div>
+      <div><b>Programas</b><a href="docente.html">Docente</a><a href="coordinador.html">Coordinador</a><a href="psicorientacion.html">Psicorientación</a><a href="rector.html">Rector</a></div>
+      <div><b>Ayuda</b><a href="solicitar.html">Solicitar AulaOS</a><a href="instalar.html">Instalar</a><a href="manual.html">Manual</a><a href="preguntas.html">Preguntas</a><a href="datos.html">Tus datos</a><a href="equipo.html">En equipo</a></div>
+    </div>
+    <p class="sample">Las capturas son de los programas reales, con datos inventados.</p>
+  </div>
+</footer>
+
+</body>
+</html>

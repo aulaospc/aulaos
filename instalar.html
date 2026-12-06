@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instalar AulaOS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<!-- Texto del capítulo 2 y el anexo D del manual -->
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="">AulaOS</a>
+    <nav aria-label="Secciones del sitio">
+      <a href="index.html#perfiles">Perfiles</a>
+      <a href="datos.html">Tus datos</a>
+      <a href="equipo.html">En equipo</a>
+      <a href="instalar.html" aria-current="page">Instalar</a>
+      <a href="manual.html">Manual</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a class="nav-cta" href="solicitar.html">Solicitar AulaOS</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band pg-hero">
+  <div class="in pg-top">
+    <div>
+      <h1>Instalar AulaOS</h1>
+      <p class="lead">Un solo instalador para los cuatro programas: eliges tu perfil y él hace el resto. No pide permisos de administrador y nunca toca tus datos.</p>
+      <div class="cta">
+        <a class="btn main" href="solicitar.html">Solicitar AulaOS</a>
+        <a class="btn ghost" href="#avisos">Si Windows avisa</a>
+      </div>
+    </div>
+    <div class="req"><span>Windows 10 (1809 o posterior) o Windows 11</span><span>64 bits</span><span>Unos 260 MB por programa</span><span>Sin permisos de administrador</span><span>Windows Hello: PIN, huella o rostro</span></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+
+    <div class="sec" id="antes">
+      <h2>Antes de instalar</h2>
+      <div class="cols c3">
+        <div class="card"><h3>Una fuente confiable</h3><p>Pide <span class="mono">AulaOS - Instalador único.exe</span> en <a href="solicitar.html">Solicitar AulaOS</a>, o recíbelo de tu institución.</p></div>
+        <div class="card"><h3>AulaOS cerrado</h3><p>Si ya tienes un programa de AulaOS abierto, ciérralo.</p></div>
+        <div class="card"><h3>Tu propio usuario</h3><p>Inicia sesión en Windows con tu usuario: el programa queda instalado para ese usuario.</p></div>
+      </div>
+    </div>
+
+    <div class="sec" id="paso-a-paso">
+      <h2>Paso a paso</h2>
+      <div class="cols">
+        <ol class="seven">
+          <li><div><b>Abre el instalador</b><span>Doble clic en <span class="mono">AulaOS - Instalador único.exe</span>. Si Windows muestra un aviso, mira más abajo.</span></div></li>
+          <li><div><b>Lee la bienvenida</b><span>Te recuerda que se instala el perfil que elijas y que, si ya lo tenías, se actualiza sin tocar tus datos.</span></div></li>
+          <li><div><b>Elige tu perfil</b><span>Docente, Coordinador, Psicorientación o Rector.</span></div></li>
+          <li><div><b>Pulsa «Instalar»</b><span>Una barra muestra el avance.</span></div></li>
+          <li><div><b>Termina</b><span>Deja marcada la casilla para abrirlo y pulsa «Finalizar». Queda un acceso en el menú Inicio y otro en el Escritorio.</span></div></li>
+        </ol>
+        <div class="pair">
+          <img class="shot" src="img/instalador-bienvenida.png" alt="La bienvenida del instalador único de AulaOS">
+          <img class="shot" src="img/instalador-perfiles.png" alt="La página «¿Qué perfil vas a usar?» con los cuatro programas" loading="lazy">
+        </div>
+      </div>
+      <div class="box importante"><b>Un perfil cada vez</b>El instalador único instala un solo programa. Si necesitas otro, ábrelo de nuevo y elige el otro perfil. Si la instalación no termina, cada programa tiene también su instalador propio, por ejemplo <span class="mono">AulaOS Rector 1.0 - Instalador.exe</span>.</div>
+    </div>
+
+    <div class="sec" id="donde">
+      <h2>Dónde queda cada cosa</h2>
+      <p>El programa y tus datos van en carpetas distintas. El instalador nunca toca la de tus datos: ni al instalar, ni al actualizar, ni al desinstalar.</p>
+      <div class="tbl"><table class="stack">
+        <thead><tr><th>Programa</th><th>El programa se instala en</th><th>Tus datos quedan en</th></tr></thead>
+        <tbody>
+          <tr><td><span class="dot" style="--c:var(--doc)"></span>Docente</td><td class="mono">%LOCALAPPDATA%\Programs\AulaOS</td><td class="mono">C:\Users\tu usuario\AulaOS</td></tr>
+          <tr><td><span class="dot" style="--c:var(--coo)"></span>Coordinador</td><td class="mono">…\Programs\AulaOS Coordinador</td><td class="mono">C:\Users\tu usuario\AulaOS Coordinador</td></tr>
+          <tr><td><span class="dot" style="--c:var(--psi)"></span>Psicorientación</td><td class="mono">…\Programs\AulaOS Psicorientación</td><td class="mono">C:\Users\tu usuario\AulaOS Psicorientación</td></tr>
+          <tr><td><span class="dot" style="--c:var(--rec)"></span>Rector</td><td class="mono">…\Programs\AulaOS Rector</td><td class="mono">C:\Users\tu usuario\AulaOS Rector</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+
+    <div class="sec" id="actualizar">
+      <h2>Actualizar sin perder nada</h2>
+      <p>Abre el instalador de la versión nueva, verifica que tu perfil esté elegido (aparece con el aviso «Ya está instalado: se actualiza.») y pulsa «Instalar». Se cambian solo los archivos del programa. La primera vez que lo abras, el programa guarda una copia «Antes de actualizar» y pone al día su base de datos.</p>
+      <div class="box nota"><b>Siempre hacia adelante</b>Una versión nueva pone al día la base de datos y, desde ese momento, las anteriores ya no la abren. Por eso existe la copia «Antes de actualizar».</div>
+    </div>
+
+  </div>
+</section>
+
+<section class="band alt" id="avisos">
+  <div class="in">
+    <div class="sec">
+      <h2>Cuando Windows o el antivirus avisan</h2>
+      <p>AulaOS no tiene firma digital, el sello con el que los grandes fabricantes certifican sus programas. Por eso, la primera vez, Windows o tu antivirus pueden desconfiar.</p>
+      <div class="tbl"><table class="stack">
+        <thead><tr><th>Lo que ves</th><th>Qué es y qué hacer</th></tr></thead>
+        <tbody>
+          <tr><td>«Windows protegió su PC»</td><td>Es SmartScreen. Si el instalador viene de una fuente confiable, pulsa «Más información» y luego «Ejecutar de todas formas». Sale solo la primera vez.</td></tr>
+          <tr><td>«Una directiva de Control de aplicaciones bloqueó este archivo», o el programa se cierra apenas abre</td><td>Es Smart App Control, que bloquea los programas sin firma y no ofrece un botón para seguir. Se apaga en Seguridad de Windows › Control de aplicaciones y navegador. Es una decisión del dueño del computador o del encargado de sistemas: en muchas versiones de Windows, una vez apagado ya no se puede volver a encender sin reinstalar Windows.</td></tr>
+          <tr><td>El programa tarda en abrir, no muestra su ventana o aparece con un borde de color</td><td>Tu antivirus (por ejemplo, Avast) lo está abriendo en su espacio aislado. Pide que agreguen a sus excepciones la carpeta del programa y la de tus datos.</td></tr>
+        </tbody>
+      </table></div>
+      <div class="box cuidado"><b>Cuidado</b>Haz estas excepciones solo con el instalador que te entregó el autor o tu institución. Y no trabajes con datos reales mientras el antivirus abra AulaOS en su espacio aislado: lo que guardes allí podría no quedar en tu carpeta de datos.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+
+    <div class="sec" id="desinstalar">
+      <h2>Desinstalar</h2>
+      <p>En la Configuración de Windows, entra en Aplicaciones › Aplicaciones instaladas, busca el programa por su nombre y versión (por ejemplo, «AulaOS Rector 1.0») y elige «Desinstalar». Tu carpeta de datos se queda donde estaba.</p>
+    </div>
+
+    <div class="sec" id="versiones">
+      <h2>Versiones actuales</h2>
+      <p>El instalador único del 05/12/2026 trae estas versiones. En Windows, el nombre de cada programa lleva su versión.</p>
+      <div class="tbl"><table class="stack">
+        <thead><tr><th>Programa</th><th>Versión</th><th>Fecha</th><th>Qué trajo</th></tr></thead>
+        <tbody>
+          <tr><td><span class="dot" style="--c:var(--doc)"></span>Docente</td><td>1.7</td><td>05/12/2026</td><td>El Planeador queda en solo lectura al terminar el año; «Próximos eventos» de Inicio en columnas por día; la agenda por horas de la semana institucional.</td></tr>
+          <tr><td><span class="dot" style="--c:var(--coo)"></span>Coordinador</td><td>1.3</td><td>05/12/2026</td><td>El intercambio con AulaOS Rector: enviar las ausencias y la asignación, y responder las observaciones del rector.</td></tr>
+          <tr><td><span class="dot" style="--c:var(--psi)"></span>Psicorientación</td><td>1.0.4</td><td>01/12/2026</td><td>«Pedir Windows Hello al abrir» en Ajustes.</td></tr>
+          <tr><td><span class="dot" style="--c:var(--rec)"></span>Rector</td><td>1.0</td><td>05/12/2026</td><td>La primera versión, con el intercambio con AulaOS Coordinador desde el comienzo.</td></tr>
+        </tbody>
+      </table></div>
+      <details style="margin-top:16px"><summary>Todas las versiones anteriores</summary>
+        <div class="tbl" style="margin-bottom:16px"><table class="stack">
+          <thead><tr><th>Programa</th><th>Versión</th><th>Fecha</th><th>Qué trajo</th></tr></thead>
+          <tbody>
+            <tr><td>Docente</td><td>1.6</td><td>01/12/2026</td><td>El programa pasa a llamarse «AulaOS Docente». «Pedir Windows Hello» en Ajustes.</td></tr>
+            <tr><td>Docente</td><td>1.5</td><td>01/12/2026</td><td>Borrar un año escolar; ocultar la Autoevaluación desde Ajustes.</td></tr>
+            <tr><td>Docente</td><td>1.4</td><td>30/11/2026</td><td>Semanas institucionales; avisos y bloqueo al terminar cada periodo.</td></tr>
+            <tr><td>Docente</td><td>1.3</td><td>27/11/2026</td><td>La Autoevaluación institucional, con «Llenar el Excel del colegio».</td></tr>
+            <tr><td>Docente</td><td>1.2</td><td>27/11/2026</td><td>La copia en la nube; Nivelación e Inicio más rápidos.</td></tr>
+            <tr><td>Docente</td><td>1.1</td><td>25/11/2026</td><td>Nivelación: la nota Niv, su asistencia y su lugar en Notas y en los Excel.</td></tr>
+            <tr><td>Docente</td><td>1.0</td><td>20/11/2026</td><td>La primera versión final.</td></tr>
+            <tr><td>Coordinador</td><td>1.2</td><td>01/12/2026</td><td>«Pedir Windows Hello al abrir» en Ajustes.</td></tr>
+            <tr><td>Coordinador</td><td>1.1</td><td>30/11/2026</td><td>La Autoevaluación institucional; la historia fija de las ausencias.</td></tr>
+            <tr><td>Coordinador</td><td>1.0</td><td>25/11/2026</td><td>La primera versión final.</td></tr>
+            <tr><td>Psicorientación</td><td>1.0.3</td><td>28/11/2026</td><td>Retoques de pantalla en Inicio, Informes y Ajustes.</td></tr>
+            <tr><td>Psicorientación</td><td>1.0.2</td><td>24/11/2026</td><td>La ventana abre maximizada; la lista «Entidad» de Remisiones vuelve a dejar elegir.</td></tr>
+            <tr><td>Psicorientación</td><td>1.0</td><td>20/11/2026</td><td>La primera versión final.</td></tr>
+          </tbody>
+        </table></div>
+      </details>
+    </div>
+
+  </div>
+</section>
+
+<footer class="band">
+  <div class="in">
+    <div class="ft">
+      <div><b>AulaOS para Windows</b><p>Creado por el Ing. Robert Carlos Martínez para los colegios de Colombia.</p></div>
+      <div><b>Programas</b><a href="docente.html">Docente</a><a href="coordinador.html">Coordinador</a><a href="psicorientacion.html">Psicorientación</a><a href="rector.html">Rector</a></div>
+      <div><b>Ayuda</b><a href="solicitar.html">Solicitar AulaOS</a><a href="instalar.html">Instalar</a><a href="manual.html">Manual</a><a href="preguntas.html">Preguntas</a><a href="datos.html">Tus datos</a><a href="equipo.html">En equipo</a></div>
+    </div>
+    <p class="sample">Las capturas son de los programas reales, con datos inventados.</p>
+  </div>
+</footer>
+
+</body>
+</html>

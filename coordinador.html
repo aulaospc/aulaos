@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AulaOS Coordinador</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<!-- Página de perfil hecha con la plantilla de docente.html. Todo el texto sale de la Parte III del manual. -->
+</head>
+<body style="--c:var(--coo)">
+
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="">AulaOS</a>
+    <nav aria-label="Secciones del sitio">
+      <a href="index.html#perfiles" aria-current="page">Perfiles</a>
+      <a href="datos.html">Tus datos</a>
+      <a href="equipo.html">En equipo</a>
+      <a href="instalar.html">Instalar</a>
+      <a href="manual.html">Manual</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a class="nav-cta" href="solicitar.html">Solicitar AulaOS</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band p-hero" id="inicio">
+  <div class="in">
+    <div class="p-top">
+      <div>
+        <h1>AulaOS Coordinador</h1>
+        <p class="tag">El cuaderno de trabajo del coordinador</p>
+        <p class="lead">Los docentes con su carga y su horario, las ausencias y cómo se cubrieron las clases, las comisiones de evaluación con sus actas, la convivencia, las remisiones y la agenda. Todo se guarda en tu computador y funciona sin internet.</p>
+        <div class="cta">
+          <a class="btn main" href="solicitar.html">Solicitar AulaOS</a>
+          <a class="btn ghost" href="#empezar">Cómo empezar</a>
+        </div>
+        <p class="note">Para el coordinador o la coordinadora, de primaria o de bachillerato.</p>
+      </div>
+      <div class="p-facts" aria-label="AulaOS Coordinador en cifras">
+        <div><b>1.3</b><span>versión actual</span></div>
+        <div><b>3</b><span>propuestas de horario automático</span></div>
+        <div><b>5 min</b><span>sin uso y se bloquea solo</span></div>
+        <div><b>14</b><span>copias diarias guardadas</span></div>
+      </div>
+    </div>
+    <div class="p-stage">
+      <div class="p-win"><img src="img/coord-inicio.png" alt="Inicio de AulaOS Coordinador: ausentes de hoy, clases sin docente, casos y la agenda del día"></div>
+      <nav class="rail" aria-label="Los cuatro programas">
+        <a class="tab" style="--c:var(--doc)" href="docente.html">Docente<small>versión 1.7</small></a>
+        <a class="tab" style="--c:var(--coo)" href="coordinador.html" aria-current="page">Coordinador<small>versión 1.3</small></a>
+        <a class="tab" style="--c:var(--psi)" href="psicorientacion.html">Psicorientación<small>versión 1.0.4</small></a>
+        <a class="tab" style="--c:var(--rec)" href="rector.html">Rector<small>versión 1.0</small></a>
+      </nav>
+    </div>
+  </div>
+</section>
+
+<div class="secnav" aria-label="En esta página">
+  <div class="in">
+    <a href="#empezar">Empezar</a>
+    <a href="#carga">Carga académica</a>
+    <a href="#horario">Horario</a>
+    <a href="#ausencias">Ausencias</a>
+    <a href="#comisiones">Comisiones</a>
+    <a href="#convivencia">Convivencia</a>
+    <a href="#agenda">Agenda</a>
+    <a href="#autoevaluacion">Autoevaluación</a>
+    <a href="#documentos">Documentos</a>
+    <a href="#copias">Copias</a>
+  </div>
+</div>
+
+<section class="band" id="ideas">
+  <div class="in">
+    <h2>Tres ideas que recorren todo el programa</h2>
+    <div class="ideas">
+      <div><h3>Protegido con Windows Hello</h3><p>Para ver los datos de estudiantes y docentes, el programa pide tu PIN, tu huella o tu rostro, y se bloquea solo.</p></div>
+      <div><h3>Nada se borra por accidente</h3><p>Docentes y estudiantes se retiran; ausencias, casos y remisiones se anulan con su motivo.</p></div>
+      <div><h3>Todo parte de la institución</h3><p>Cursos, áreas, horas y docentes con su carga son la base del horario, las ausencias y las comisiones.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="empezar" style="background:var(--panel)">
+  <div class="in">
+    <h2>Listo en cinco pasos</h2>
+    <p class="lead">El programa no trae datos de ningún otro lado: la institución, los docentes y los estudiantes los pones tú. Este es el orden que funciona mejor.</p>
+    <div class="start">
+      <ol class="seven">
+        <li><div><b>Tu perfil</b><span>Tu nombre, la institución y el nivel a cargo: primaria o bachillerato.</span></div></li>
+        <li><div><b>La institución</b><span>Los cursos, el SIEE, las áreas con sus asignaturas y las horas de clase.</span></div></li>
+        <li><div><b>Los estudiantes</b><span>Las listas de cada salón, importadas desde Excel con vista previa.</span></div></li>
+        <li><div><b>Los docentes</b><span>Cada docente con su carga académica.</span></div></li>
+        <li><div><b>El horario</b><span>A mano, curso por curso, o con el horario automático.</span></div></li>
+      </ol>
+      <img class="shot" src="img/coord-cursos.png" alt="Ajustes, pestaña Cursos, con dos grados y dos cursos en cada uno">
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+
+    <article class="feat" id="carga">
+      <div class="txt">
+        <p class="kick">Docentes y carga académica</p>
+        <h2>La carga de cada docente, con el mínimo de horas a la vista</h2>
+        <ul>
+          <li>La carga une docente, asignatura, curso y horas.</li>
+          <li>El programa avisa si un docente queda por debajo del mínimo de su nivel.</li>
+          <li>La atención a las familias, con hasta 10 franjas por docente.</li>
+          <li>Los docentes nunca se borran: se retiran y se pueden reactivar.</li>
+        </ul>
+        <div class="norma"><b>Lo que dice la norma</b>El Decreto 1850 de 2002, hoy en el Decreto 1075 de 2015, fija la asignación académica: 22 horas semanales en básica secundaria y media, y 25 en primaria.</div>
+      </div>
+      <img class="shot" src="img/coord-carga.png" alt="La pestaña Carga académica con la ficha de un docente de Matemáticas" loading="lazy">
+    </article>
+
+    <article class="feat flip" id="horario">
+      <div class="txt">
+        <p class="kick">Horario de la institución</p>
+        <h2>El horario se arma a mano o con tres propuestas automáticas</h2>
+        <ul>
+          <li>La semana de cada curso, con sus clases y el recreo.</li>
+          <li>El horario general de un día muestra qué docente falta y qué clases quedan sin cubrir.</li>
+          <li>El horario automático puede respetar lo que ya pusiste o empezar de cero.</li>
+          <li>Antes de aplicarlo, el programa guarda una copia de seguridad.</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/coord-horario-automatico.png" alt="La ventana Horario automático con sus opciones" loading="lazy">
+    </article>
+
+    <article class="feat" id="ausencias">
+      <div class="txt">
+        <p class="kick">Ausencias de docentes</p>
+        <h2>Cuando falta un docente, decides qué pasa con cada clase</h2>
+        <ul>
+          <li>Docente, fecha, tipo y si falta todo el día o algunas horas.</li>
+          <li>Cada clase queda sin cubrir, la cubre otro docente o se adelanta otra, solo ese día.</li>
+          <li>El soporte se adjunta; las ausencias se anulan, no se eliminan.</li>
+          <li>Las ausencias de unas fechas viajan al rector en un archivo, y aquí respondes sus observaciones.</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/coord-ausencias.png" alt="Una incapacidad de todo el día con dos clases ya cubiertas por otro docente" loading="lazy">
+    </article>
+
+    <article class="feat flip" id="comisiones">
+      <div class="txt">
+        <p class="kick">Comisiones de evaluación</p>
+        <h2>La comisión de cada grado y periodo, con su acta lista para firmar</h2>
+        <ul>
+          <li>Los docentes del grado aparecen solos y el programa calcula el quórum.</li>
+          <li>Primero van quienes pierden tres o más áreas.</li>
+          <li>El acta sale en Word o PDF, con BORRADOR mientras la comisión está abierta.</li>
+          <li>En el último periodo, AulaOS sugiere quién reprueba; la comisión decide.</li>
+        </ul>
+        <div class="norma"><b>Lo que dice la norma</b>El Decreto 1290 de 2009, artículo 11, pide a cada institución comisiones para el seguimiento de la evaluación y la promoción. Su forma de trabajo la define el SIEE.</div>
+      </div>
+      <img class="shot" src="img/coord-comisiones.png" alt="La comisión de 6.° del periodo 4, abierta, con sus seis asistentes" loading="lazy">
+    </article>
+
+    <article class="feat" id="convivencia">
+      <div class="txt">
+        <p class="kick">Académico, Convivencia y Remisiones</p>
+        <h2>Casos, situaciones y remisiones se siguen igual, de principio a fin</h2>
+        <ul>
+          <li>Casos académicos con sus seguimientos, hasta que se cierran.</li>
+          <li>Situaciones de convivencia de tipo I, II y III, con varios estudiantes a la vez.</li>
+          <li>Remisiones a ICBF, Comisaría, EPS, Psicorientación y otras, de «Enviada» a «Respondida».</li>
+          <li>Todo se anula con su motivo; nada se pierde.</li>
+        </ul>
+        <div class="norma"><b>Lo que dice la norma</b>La Ley 1620 de 2013 creó el Sistema Nacional de Convivencia Escolar, y el Decreto 1965 de 2013, artículo 40, clasifica las situaciones en tipos I, II y III.</div>
+      </div>
+      <img class="shot" src="img/coord-convivencia.png" alt="Una situación de convivencia tipo I con dos estudiantes y el acudiente citado" loading="lazy">
+    </article>
+
+    <article class="feat flip" id="agenda">
+      <div class="txt">
+        <p class="kick">Agenda</p>
+        <h2>La semana de la coordinación, con el aviso de los cruces</h2>
+        <ul>
+          <li>Reuniones, comités, capacitaciones, citaciones y eventos, de lunes a domingo.</li>
+          <li>Cada actividad lleva su tipo, sus horas, su lugar y una nota.</li>
+          <li>Queda programada, realizada o cancelada; no se borra.</li>
+          <li>Los cruces se avisan sin impedirlos.</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/coord-agenda.png" alt="La agenda de la semana del 23 al 29 de noviembre de 2026 con seis actividades" loading="lazy">
+    </article>
+
+    <article class="feat" id="autoevaluacion">
+      <div class="txt">
+        <p class="kick">Autoevaluación institucional</p>
+        <h2>Las cuatro gestiones de la Guía 34, juntas en un solo lugar</h2>
+        <ul>
+          <li>Cada grupo de docentes llena una gestión, y tú cargas su Excel con vista previa.</li>
+          <li>Lo que corriges queda marcado con un lápiz y se puede volver a lo del grupo.</li>
+          <li>La calificación general cuenta niveles y promedios.</li>
+          <li>El Excel completo junta las cuatro gestiones.</li>
+        </ul>
+        <div class="norma"><b>Lo que dice la norma</b>La Guía 34 del Ministerio de Educación Nacional (2008) propone la autoevaluación por gestiones, procesos y componentes, en cuatro niveles.</div>
+      </div>
+      <img class="shot" src="img/coord-autoevaluacion.png" alt="Autoevaluación con tres gestiones cargadas y la calificación general" loading="lazy">
+    </article>
+
+    <article class="feat flip" id="documentos">
+      <div class="txt">
+        <p class="kick">Documentos e informes</p>
+        <h2>Los documentos de la coordinación y el informe de ausencias en PDF</h2>
+        <ul>
+          <li>PDF, Word e imágenes de hasta 50 MB; el original no se toca.</li>
+          <li>Generales y Formatos con carpetas de hasta tres niveles.</li>
+          <li>Un documento se vincula a una persona o a un registro.</li>
+          <li>El informe de ausencias de docentes se revisa en vista previa y se guarda en PDF.</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/coord-informes.png" alt="El informe de ausencias del año con su vista previa" loading="lazy">
+    </article>
+
+    <article class="feat" id="copias">
+      <div class="txt">
+        <p class="kick">Copias de seguridad</p>
+        <h2>Una copia cada día, y otra antes de cada paso grande</h2>
+        <ul>
+          <li>Se guardan las 14 copias diarias más recientes.</li>
+          <li>Antes de importar estudiantes o aplicar el horario automático, una copia más.</li>
+          <li>Las importaciones se pueden deshacer.</li>
+          <li>El año nuevo copia los ajustes de la institución, no los estudiantes ni la carga.</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/coord-copias.png" alt="Las copias del día: la automática y la de antes del horario automático" loading="lazy">
+    </article>
+
+  </div>
+</section>
+
+<section class="band close">
+  <div class="in cl">
+    <div>
+      <h2>Empieza con AulaOS Coordinador</h2>
+      <p class="lead">Solicita AulaOS dejando tu correo y, con el instalador único, elige «AulaOS Coordinador». El manual lo explica todo, paso a paso, en su Parte III.</p>
+      <div class="req" style="color:#fff"><span>Windows 10 (1809) o Windows 11</span><span>64 bits</span><span>Unos 260 MB</span><span>Windows Hello</span></div>
+    </div>
+    <div class="cta" style="margin-top:0">
+      <a class="btn main" href="solicitar.html">Solicitar AulaOS</a>
+      <a class="btn ghost" href="manual.html">Leer el manual</a>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>Los otros programas</h2>
+    <div class="others">
+      <a class="other" style="--c:var(--doc)" href="docente.html"><b>Docente</b><span>Para planear tus clases, tomar asistencia y poner notas.</span></a>
+      <a class="other" style="--c:var(--psi)" href="psicorientacion.html"><b>Psicorientación</b><span>Para acompañar y hacer seguimiento a los estudiantes.</span></a>
+      <a class="other" style="--c:var(--rec)" href="rector.html"><b>Rector</b><span>Para dirigir la institución, su gobierno escolar y el Fondo.</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="in">
+    <div class="ft">
+      <div><b>AulaOS para Windows</b><p>Creado por el Ing. Robert Carlos Martínez para los colegios de Colombia.</p></div>
+      <div><b>Programas</b><a href="docente.html">Docente</a><a href="coordinador.html">Coordinador</a><a href="psicorientacion.html">Psicorientación</a><a href="rector.html">Rector</a></div>
+      <div><b>Ayuda</b><a href="solicitar.html">Solicitar AulaOS</a><a href="instalar.html">Instalar</a><a href="manual.html">Manual</a><a href="preguntas.html">Preguntas</a><a href="datos.html">Tus datos</a><a href="equipo.html">En equipo</a></div>
+    </div>
+    <p class="sample">Las capturas son de los programas reales, con datos inventados.</p>
+  </div>
+</footer>
+
+</body>
+</html>

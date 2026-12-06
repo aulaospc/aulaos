@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AulaOS para Windows</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<style>
+/* Solo de la página de inicio; lo común está en estilos.css */
+.hero{background:var(--navy);color:#fff;padding-bottom:0;overflow:hidden}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px 48px;align-items:end}
+.hero h1{font-size:clamp(36px,5.2vw,60px);font-weight:700}
+.hero .lead{color:#cbd6f0}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.16);border-radius:12px;overflow:hidden}
+.facts div{background:#183a7e;padding:14px 16px}
+.facts b{display:block;font-size:26px;line-height:1.1}
+.facts span{font-size:14px;color:#c4d0ee}
+.stage{margin-top:110px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start}
+.stack{position:relative;aspect-ratio:16/9.6;max-height:640px}
+.win{position:absolute;inset:0;margin:0;border-radius:12px 12px 0 0;overflow:hidden;background:#fff;box-shadow:0 -2px 0 rgba(255,255,255,.12),0 18px 50px rgba(0,0,0,.35);transition:transform .45s ease,opacity .45s ease;border-top:6px solid var(--c);transform-origin:50% 0}
+.win img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.win[data-pos="0"]{z-index:4;transform:none}
+.win[data-pos="1"]{z-index:3;transform:translateY(-22px) scale(.96);opacity:.9}
+.win[data-pos="2"]{z-index:2;transform:translateY(-44px) scale(.92);opacity:.75}
+.win[data-pos="3"]{z-index:1;transform:translateY(-66px) scale(.88);opacity:.6}
+.tabs{display:flex;flex-direction:column;gap:6px;padding-top:28px}
+.safe{background:var(--panel)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:center}
+.points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px}
+.points div{border-top:3px solid var(--navy);padding-top:12px}
+:root[data-theme=dark] .points div{border-color:#5b7fd0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .points div{border-color:#5b7fd0}}
+.points p{color:var(--soft);font-size:15px;margin-top:6px}
+.vault{position:relative;aspect-ratio:1/1;max-width:420px;width:100%;justify-self:center}
+.vault svg{width:100%;height:100%}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);align-items:center;margin-top:32px}
+.node{border-radius:14px;padding:22px;color:#fff;background:var(--c)}
+.node b{font-size:20px;display:block}
+.node span{font-size:14px;opacity:.92}
+.pipes{display:flex;flex-direction:column;gap:14px;padding:0 10px}
+.pipe{display:flex;align-items:center;gap:10px;font-size:15px}
+.pipe i{flex:1;height:2px;background:var(--line);position:relative}
+.pipe i::after{content:"";position:absolute;top:-5px;border:6px solid transparent}
+.pipe.r i::after{right:-2px;border-left-color:var(--soft)}
+.pipe.l i::after{left:-2px;border-right-color:var(--soft)}
+.pipe em{font-style:normal;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;white-space:nowrap}
+.flow-note{color:var(--soft);font-size:15px;margin-top:20px;max-width:70ch}
+.steps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start;margin-top:28px}
+.steps ol{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:18px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700;font-size:18px}
+.steps li p{color:var(--soft);font-size:15px;margin-top:2px}
+.book{background:var(--navy);color:#fff}
+.bk{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:40px;align-items:center}
+.cover{width:170px;aspect-ratio:8.5/11;background:#fff;border-radius:4px 8px 8px 4px;position:relative;box-shadow:12px 14px 0 rgba(0,0,0,.25);display:grid;place-items:center;padding:18px}
+.cover img{width:70%}
+.cover i{position:absolute;right:-8px;width:10px;height:16%;border-radius:0 3px 3px 0}
+.book .lead{color:#cbd6f0}
+.caption{background:var(--bg)}
+@media(max-width:1000px){.top{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:820px){.two,.steps{grid-template-columns:minmax(0,1fr)}.vault{max-width:300px;order:-1}.flow{grid-template-columns:minmax(0,1fr);gap:14px}.pipes{padding:0}.pipe i{display:none}.pipe em{white-space:normal}.bk{grid-template-columns:minmax(0,1fr)}.cover{width:130px}}
+@media(max-width:600px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.points{grid-template-columns:minmax(0,1fr)}.stage{grid-template-columns:minmax(0,1fr);margin-top:28px}.tabs{flex-direction:row;flex-wrap:wrap;padding-top:0;order:-1;margin-bottom:22px}.stack{aspect-ratio:4/3.3}}
+@media(prefers-reduced-motion:reduce){.win{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="#inicio"><img src="img/logo.png" alt="">AulaOS</a>
+    <nav aria-label="Secciones">
+      <a href="#perfiles">Perfiles</a>
+      <a href="datos.html">Tus datos</a>
+      <a href="equipo.html">En equipo</a>
+      <a href="instalar.html">Instalar</a>
+      <a href="manual.html">Manual</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a class="nav-cta" href="solicitar.html">Solicitar AulaOS</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band hero" id="inicio">
+  <div class="in">
+    <div class="top">
+      <div>
+        <h1>El trabajo del colegio, ordenado en tu computador</h1>
+        <p class="lead">AulaOS son cuatro programas para Windows, uno por cada cargo del colegio: docente, coordinación, psicorientación y rectoría. Se instalan con un solo instalador y tus datos se quedan en tu equipo.</p>
+        <div class="cta">
+          <a class="btn main" href="solicitar.html">Solicitar AulaOS</a>
+          <a class="btn ghost" href="#perfiles">Ver los cuatro perfiles</a>
+        </div>
+        <p class="note">Se adquiere por licencia. Para Windows 10 y 11 de 64 bits, en español.</p>
+      </div>
+      <div class="facts" aria-label="AulaOS en cifras">
+        <div><b>4</b><span>programas, un instalador</span></div>
+        <div><b>1.7</b><span>versión de Docente</span></div>
+        <div><b>0</b><span>cuentas ni nube para empezar</span></div>
+        <div><b>258</b><span>páginas de manual</span></div>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="stack" id="stack">
+        <figure class="win" style="--c:var(--doc)" data-k="doc" data-pos="0"><img src="img/docente-inicio.png" alt="Pantalla de inicio de AulaOS Docente con el horario del día, los grupos y la asistencia acumulada"></figure>
+        <figure class="win" style="--c:var(--coo)" data-k="coo" data-pos="1"><img src="img/coord-inicio.png" alt="Pantalla de inicio de AulaOS Coordinador"></figure>
+        <figure class="win" style="--c:var(--psi)" data-k="psi" data-pos="2"><img src="img/psico-inicio.png" alt="Pantalla de inicio de AulaOS Psicorientación"></figure>
+        <figure class="win" style="--c:var(--rec)" data-k="rec" data-pos="3"><img src="img/rector-inicio.png" alt="Pantalla de inicio de AulaOS Rector con avisos, agenda y requerimientos"></figure>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Ver cada programa">
+        <button class="tab" role="tab" id="t-doc" data-k="doc" style="--c:var(--doc)" aria-selected="true">Docente<small>versión 1.7</small></button>
+        <button class="tab" role="tab" id="t-coo" data-k="coo" style="--c:var(--coo)" aria-selected="false">Coordinador<small>versión 1.3</small></button>
+        <button class="tab" role="tab" id="t-psi" data-k="psi" style="--c:var(--psi)" aria-selected="false">Psicorientación<small>versión 1.0.4</small></button>
+        <button class="tab" role="tab" id="t-rec" data-k="rec" style="--c:var(--rec)" aria-selected="false">Rector<small>versión 1.0</small></button>
+      </div>
+    </div>
+  </div>
+</section>
+<p class="caption">Pantallas reales de los programas, con datos inventados.</p>
+
+<section class="band" id="perfiles">
+  <div class="in">
+    <h2>Un programa para cada cargo</h2>
+    <p class="lead">Instalas solo el que necesitas. Todos se manejan igual: el mismo menú, la ayuda con F1 y nada se borra por accidente.</p>
+    <div class="profiles">
+      <article class="pf" style="--c:var(--doc)">
+        <div class="hd"><small>AulaOS Docente 1.7</small><h3>Docente</h3></div>
+        <p class="who">Para planear tus clases, tomar asistencia y poner notas.</p>
+        <ul><li>Grupos, estudiantes y horario semanal</li><li>Asistencia y notas por periodo, con nivelación</li><li>Planeador de clases con seguimiento</li><li>Dirección de grupo y observador, con Windows Hello</li><li>Documentos y autoevaluación</li></ul>
+        <a class="more" href="docente.html">Conocer Docente</a>
+      </article>
+      <article class="pf" style="--c:var(--coo)">
+        <div class="hd"><small>AulaOS Coordinador 1.3</small><h3>Coordinador</h3></div>
+        <p class="who">Para coordinar a tus docentes, los horarios y las ausencias.</p>
+        <ul><li>Docentes, carga académica y horario automático</li><li>Ausencias de docentes</li><li>Comisiones de evaluación</li><li>Académico, convivencia y remisiones</li><li>Agenda, documentos e informes</li></ul>
+        <a class="more" href="coordinador.html">Conocer Coordinador</a>
+      </article>
+      <article class="pf" style="--c:var(--psi)">
+        <div class="hd"><small>AulaOS Psicorientación 1.0.4</small><h3>Psicorientación</h3></div>
+        <p class="who">Para acompañar y hacer seguimiento a los estudiantes.</p>
+        <ul><li>Ficha de cada estudiante</li><li>Seguimiento académico y disciplinario</li><li>PIAR según el Decreto 1421 de 2017</li><li>Remisiones y agenda</li><li>Documentos, adjuntos e informes</li></ul>
+        <a class="more" href="psicorientacion.html">Conocer Psicorientación</a>
+      </article>
+      <article class="pf" style="--c:var(--rec)">
+        <div class="hd"><small>AulaOS Rector 1.0</small><h3>Rector</h3></div>
+        <p class="who">Para dirigir la institución, su gobierno escolar y el Fondo.</p>
+        <ul><li>Gobierno escolar: órganos, sesiones y actos</li><li>Fondo de Servicios Educativos</li><li>Personal, evaluación y asignación académica</li><li>PEI, planes y bienes</li><li>Requerimientos, estudiantes e informes</li></ul>
+        <a class="more" href="rector.html">Conocer Rector</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band safe" id="datos">
+  <div class="in two">
+    <div>
+      <h2>Tus datos no salen de tu computador</h2>
+      <p class="lead">Notas, observaciones, PIAR y actas son información sensible. AulaOS la guarda en una carpeta de tu equipo, no en un servidor de otros.</p>
+      <div class="points" style="margin-top:28px">
+        <div><h3>Windows Hello</h3><p>Las secciones delicadas se abren con tu PIN, huella o rostro y se vuelven a bloquear al salir.</p></div>
+        <div><h3>Copias de seguridad</h3><p>Una copia con un clic, y AulaOS hace una por su cuenta antes de cada cambio grande.</p></div>
+        <div><h3>Restaurar en otro equipo</h3><p>Si cambias de computador, llevas tu copia y sigues donde ibas.</p></div>
+        <div><h3>Ley 1581 de 2012</h3><p>Pensado para el cuidado de los datos personales de estudiantes y familias.</p></div>
+      </div>
+      <div class="cta"><a class="btn solid" href="datos.html">Cómo se protegen tus datos</a></div>
+    </div>
+    <div class="vault" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <defs><linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a56b8"/><stop offset="1" stop-color="#13306B"/></linearGradient></defs>
+        <ellipse cx="200" cy="360" rx="150" ry="14" fill="#13306B" opacity=".12"/>
+        <rect x="60" y="70" width="280" height="190" rx="14" fill="#13306B"/>
+        <rect x="74" y="84" width="252" height="162" rx="6" fill="#fff"/>
+        <rect x="74" y="84" width="252" height="22" fill="#e9eef8"/>
+        <rect x="74" y="106" width="58" height="140" fill="#f3f6fb"/>
+        <g fill="#dfe6f2"><rect x="84" y="118" width="38" height="8" rx="3"/><rect x="84" y="134" width="38" height="8" rx="3"/><rect x="84" y="150" width="38" height="8" rx="3"/><rect x="84" y="166" width="38" height="8" rx="3"/></g>
+        <rect x="144" y="118" width="44" height="34" rx="5" fill="#1F6FE5" opacity=".9"/><rect x="196" y="118" width="44" height="34" rx="5" fill="#7A4FD8" opacity=".9"/><rect x="248" y="118" width="44" height="34" rx="5" fill="#0F9D8A" opacity=".9"/>
+        <g fill="#e4e9f3"><rect x="144" y="164" width="168" height="8" rx="3"/><rect x="144" y="180" width="140" height="8" rx="3"/><rect x="144" y="196" width="156" height="8" rx="3"/></g>
+        <path d="M170 260h60l12 40h-84z" fill="#0d2352"/>
+        <rect x="128" y="298" width="144" height="12" rx="6" fill="#13306B"/>
+        <g transform="translate(250 190)">
+          <path d="M60 0l56 20v40c0 40-26 64-56 76-30-12-56-36-56-76V20z" fill="url(#sh)" stroke="#fff" stroke-width="5"/>
+          <rect x="38" y="56" width="44" height="36" rx="6" fill="#fff"/>
+          <path d="M46 56v-10a14 14 0 0128 0v10" fill="none" stroke="#fff" stroke-width="7"/>
+          <circle cx="60" cy="72" r="5" fill="#13306B"/><rect x="58" y="74" width="4" height="10" rx="2" fill="#13306B"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="equipo">
+  <div class="in">
+    <h2>Coordinación y rectoría trabajan con los mismos datos</h2>
+    <p class="lead">Sin conexión entre equipos: un programa exporta un archivo y el otro lo abre. Nadie escribe dos veces lo mismo.</p>
+    <div class="flow">
+      <div class="node" style="--c:var(--coo)"><b>Coordinador</b><span>Arma la asignación académica y registra las ausencias</span></div>
+      <div class="pipes">
+        <div class="pipe r"><em>Asignación académica</em><i></i></div>
+        <div class="pipe r"><em>Ausencias de docentes</em><i></i></div>
+        <div class="pipe l"><i></i><em>Observaciones del rector</em></div>
+      </div>
+      <div class="node" style="--c:var(--rec)"><b>Rector</b><span>Revisa, aprueba y devuelve sus observaciones</span></div>
+    </div>
+    <p class="flow-note">Los archivos viajan como tú prefieras: memoria USB, correo o una carpeta compartida. Antes de abrir uno, el programa lo revisa seis veces.</p>
+    <div class="cta"><a class="btn solid" href="equipo.html">Ver el ida y vuelta completo</a></div>
+  </div>
+</section>
+
+<section class="band safe" id="instalar">
+  <div class="in">
+    <h2>Instalar toma un par de minutos</h2>
+    <div class="steps">
+      <div>
+        <ol>
+          <li><div><h3>Pide el instalador único</h3><p>Deja tu correo en Solicitar AulaOS y recibes un solo archivo para los cuatro programas.</p></div></li>
+          <li><div><h3>Elige tu perfil</h3><p>Docente, Coordinador, Psicorientación o Rector. Si luego necesitas otro, abres el instalador de nuevo.</p></div></li>
+          <li><div><h3>Abre AulaOS y sigue el asistente</h3><p>Escribe tu nombre y tu institución, y empieza a trabajar.</p></div></li>
+        </ol>
+        <div class="req"><span>Windows 10 (1809) o Windows 11</span><span>64 bits</span><span>Sin permisos de administrador</span><span>Actualiza sin perder datos</span></div>
+        <div class="cta"><a class="btn main" style="background:var(--navy);color:#fff" href="solicitar.html">Solicitar AulaOS</a></div>
+      </div>
+      <img class="shot" src="img/instalador-perfiles.png" alt="Instalador único de AulaOS en el paso «¿Qué perfil vas a usar?» con los cuatro programas">
+    </div>
+  </div>
+</section>
+
+<section class="band book" id="manual">
+  <div class="in bk">
+    <div class="cover" aria-hidden="true"><img src="img/logo.png" alt=""><i style="top:18%;background:#1F6FE5"></i><i style="top:36%;background:#7A4FD8"></i><i style="top:54%;background:#0F9D8A"></i><i style="top:72%;background:#C96A00"></i></div>
+    <div>
+      <h2>El manual de usuario, en un solo libro</h2>
+      <p class="lead">Los cuatro programas explicados paso a paso en 258 páginas, con capturas reales. Cada parte tiene su color en el borde de la página, para encontrarla con el libro cerrado.</p>
+    </div>
+    <a class="btn main" href="manual.html">Ver el manual</a>
+  </div>
+</section>
+
+<section class="band" id="preguntas">
+  <div class="in">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq">
+      <details><summary>¿Necesito internet para usar AulaOS?</summary><p>No para el trabajo diario. Los datos se guardan en tu computador.</p></details>
+      <details><summary>Windows dice que bloqueó la instalación</summary><p>AulaOS no tiene firma digital, y SmartScreen o Smart App Control desconfían la primera vez. En <a href="instalar.html#avisos">Instalar</a> está qué hacer en cada caso.</p></details>
+      <details><summary>Mi antivirus aisló AulaOS</summary><p>Algunos antivirus, como Avast, abren programas nuevos en un espacio aislado y AulaOS no muestra su ventana. Pide que agreguen a sus excepciones la carpeta del programa y la de tus datos.</p></details>
+      <details><summary>¿Cuánto cuesta AulaOS?</summary><p>Se adquiere por licencia. Deja tu correo en <a href="solicitar.html">Solicitar AulaOS</a> y el autor te escribe con las condiciones.</p></details>
+      <details><summary>¿Puedo tener dos perfiles en el mismo computador?</summary><p>Sí. Abres el instalador único otra vez y eliges el otro perfil.</p></details>
+      <details><summary>¿Qué pasa con mis datos al actualizar?</summary><p>Nada. El instalador cambia solo el programa y nunca toca tu carpeta de datos.</p></details>
+      <details><summary>¿Cambié de computador, cómo me llevo todo?</summary><p>Con una copia de seguridad: la llevas al equipo nuevo y la restauras desde Ajustes.</p></details>
+    </div>
+    <div class="cta"><a class="btn solid" href="preguntas.html">Todas las preguntas</a></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="in">
+    <div class="ft">
+      <div><b>AulaOS para Windows</b><p>Creado por el Ing. Robert Carlos Martínez para los colegios de Colombia.</p></div>
+      <div><b>Programas</b><a href="docente.html">Docente</a><a href="coordinador.html">Coordinador</a><a href="psicorientacion.html">Psicorientación</a><a href="rector.html">Rector</a></div>
+      <div><b>Ayuda</b><a href="solicitar.html">Solicitar AulaOS</a><a href="instalar.html">Instalar</a><a href="manual.html">Manual</a><a href="preguntas.html">Preguntas</a><a href="datos.html">Tus datos</a><a href="equipo.html">En equipo</a></div>
+    </div>
+    <p class="sample">Las capturas son de los programas reales, con datos inventados.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const order=['doc','coo','psi','rec'];
+  const wins=[...document.querySelectorAll('.win')];
+  const tabs=[...document.querySelectorAll('.tab')];
+  const show=k=>{
+    const i=order.indexOf(k);
+    const seq=order.slice(i).concat(order.slice(0,i));
+    wins.forEach(w=>w.dataset.pos=seq.indexOf(w.dataset.k));
+    tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.k===k));
+  };
+  tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.k)));
+  document.querySelector('.tabs').addEventListener('keydown',e=>{
+    if(!['ArrowDown','ArrowUp','ArrowLeft','ArrowRight'].includes(e.key))return;
+    e.preventDefault();
+    const cur=tabs.findIndex(t=>t.getAttribute('aria-selected')==='true');
+    const n=(cur+(e.key==='ArrowDown'||e.key==='ArrowRight'?1:3))%4;
+    show(tabs[n].dataset.k);tabs[n].focus();
+  });
+}
+</script>
+</body>
+</html>

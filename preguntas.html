@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preguntas frecuentes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<!-- Texto del anexo A del manual -->
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="">AulaOS</a>
+    <nav aria-label="Secciones del sitio">
+      <a href="index.html#perfiles">Perfiles</a>
+      <a href="datos.html">Tus datos</a>
+      <a href="equipo.html">En equipo</a>
+      <a href="instalar.html">Instalar</a>
+      <a href="manual.html">Manual</a>
+      <a href="preguntas.html" aria-current="page">Preguntas</a>
+      <a class="nav-cta" href="solicitar.html">Solicitar AulaOS</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band pg-hero">
+  <div class="in pg-top">
+    <div>
+      <h1>Preguntas frecuentes</h1>
+      <p class="lead">Las dudas que más se repiten, con una respuesta corta. La explicación completa está en el manual, y en cualquier programa F1 abre su propia ayuda.</p>
+    </div>
+    <div class="req"><span><a href="#todos">Los cuatro programas</a></span><span><a href="#docente">Docente</a></span><span><a href="#coordinador">Coordinador</a></span><span><a href="#psicorientacion">Psicorientación</a></span><span><a href="#rector">Rector</a></span></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+
+    <div class="qgroup" id="todos" style="margin-top:0">
+      <h2>Para los cuatro programas</h2>
+      <div class="faq">
+        <details><summary>¿Cuánto cuesta AulaOS?</summary><p>AulaOS se adquiere por licencia. Deja tu correo en <a href="solicitar.html">Solicitar AulaOS</a> y el autor te escribe con las condiciones.</p></details>
+        <details><summary>¿AulaOS necesita internet?</summary><p>No. Todo se guarda en tu computador, y los archivos entre el Coordinador y el Rector los llevas tú, en una memoria USB o por correo. Solo la copia en la nube de AulaOS Docente usa el programa de tu nube.</p></details>
+        <details><summary>¿Puedo tener dos programas de AulaOS en el mismo computador?</summary><p>Sí. Cada uno tiene su nombre en el menú Inicio y su carpeta de datos, y no ve los datos de los otros. El instalador único instala uno a la vez.</p></details>
+        <details><summary>¿Se pierden mis datos si actualizo o desinstalo?</summary><p>No. El instalador nunca toca la carpeta de tus datos. Al abrir la versión nueva, el programa pone al día su base de datos y, antes, guarda una copia «Antes de actualizar».</p></details>
+        <details><summary>Windows dice que protegió mi PC. ¿Es un virus?</summary><p>No: AulaOS no tiene firma digital y SmartScreen desconfía la primera vez. Si el instalador viene del autor o de tu institución, pulsa «Más información» y «Ejecutar de todas formas». Los demás avisos están en <a href="instalar.html#avisos">Instalar</a>.</p></details>
+        <details><summary>El programa no muestra su ventana o aparece con un borde de color</summary><p>Lo está abriendo tu antivirus en su espacio aislado. Pide que agreguen a sus excepciones la carpeta del programa y la de tus datos, y no trabajes con datos reales mientras tanto.</p></details>
+        <details><summary>Mi computador no tiene PIN, huella ni rostro</summary><p>El programa te lo dice y te lleva a las opciones de inicio de sesión de Windows. Configura allí un PIN y vuelve al programa.</p></details>
+        <details><summary>Borré algo por error. ¿Lo pierdo?</summary><p>Casi nunca. Las personas se retiran, los registros se anulan y los documentos van a la Papelera, de donde se sacan. Si de verdad se borró, restaura la copia más reciente anterior al error.</p></details>
+        <details><summary>¿Dónde están mis datos?</summary><p>En una carpeta con el nombre del programa dentro de tu usuario de Windows, por ejemplo <span class="mono">C:\Users\tu usuario\AulaOS Rector</span>. Cada programa la muestra en Ajustes › Datos y aplicación.</p></details>
+        <details><summary>¿Cómo paso mis datos a un computador nuevo?</summary><p>Guarda una copia fresca en una memoria USB, instala el mismo programa en el equipo nuevo y restaura esa copia con «Restaurar otra copia…». Nunca copies la carpeta de datos a mano. El paso a paso está en <a href="datos.html#otro-equipo">Tus datos</a>.</p></details>
+        <details><summary>¿Qué versión tengo?</summary><p>En Windows, en Aplicaciones › Aplicaciones instaladas, cada programa lleva su versión en el nombre. Lo que trajo cada una está en <a href="instalar.html#versiones">Instalar</a>.</p></details>
+      </div>
+    </div>
+
+    <div class="qgroup" id="docente" style="--c:var(--doc)">
+      <h2><span class="dot"></span>AulaOS Docente</h2>
+      <div class="faq">
+        <details><summary>¿Cómo traigo a todos los estudiantes de una vez?</summary><p>En Grupos, elige el curso y pulsa «Importar desde Excel…». Pide a la secretaría el listado de cada curso en Excel.</p></details>
+        <details><summary>Una clase no se dio. ¿Qué hago con la asistencia?</summary><p>Registra la novedad de clase en el Horario, con su motivo y, si quieres, la fecha de recuperación. Asistencia la muestra; si la clase se dio en parte, igual puedes tomar la asistencia.</p></details>
+        <details><summary>¿Tengo que crear las actividades en cada periodo?</summary><p>No: «Copiar de otro periodo…» trae las de otro. Recuerda guardar con «Guardar» o Ctrl + S.</p></details>
+        <details><summary>No uso la Autoevaluación. ¿Puedo quitarla del menú?</summary><p>Sí. Apaga «Usar Autoevaluación» en Ajustes › General › Año escolar y notas. No se borra nada.</p></details>
+        <details><summary>¿Cómo empiezo el año escolar siguiente?</summary><p>En Ajustes, con «Nuevo año escolar…». Empieza en blanco y puedes traer lo que marques del año anterior, como tus cursos.</p></details>
+        <details><summary>¿Puedo guardar mis copias en OneDrive o Google Drive?</summary><p>Sí, con «Copia en la nube» en Ajustes › Copias de seguridad. Ten en cuenta que esa nube sube tus copias, con datos de los estudiantes, a sus servidores.</p></details>
+        <details><summary>El Planeador ya no me deja agregar clases</summary><p>Pasó el último día del último periodo: el Planeador queda en solo lectura, y sigues pudiendo consultar, filtrar y buscar.</p></details>
+      </div>
+    </div>
+
+    <div class="qgroup" id="coordinador" style="--c:var(--coo)">
+      <h2><span class="dot"></span>AulaOS Coordinador</h2>
+      <div class="faq">
+        <details><summary>El horario automático no puso todas las clases</summary><p>Revisa las opciones, en especial las horas en que un docente no puede y el máximo de horas de la misma asignatura en un día, y vuelve a armar la propuesta. Nada se guarda hasta que tú lo confirmas.</p></details>
+        <details><summary>Registré una ausencia por error</summary><p>Anúlala con su motivo: deja de contar y queda guardada para consultarla, con «Mostrar las anuladas».</p></details>
+        <details><summary>Terminé una comisión y debo corregir algo</summary><p>«Reabrir comisión» la abre otra vez mientras no tenga el acta firmada; si la tiene, primero se quita.</p></details>
+        <details><summary>¿Cómo le llegan al rector las ausencias y la asignación?</summary><p>Con «Enviar al rector…» en Docentes › Ausencias y «Enviar la asignación al rector…» en Docentes. Cada uno guarda un archivo que le llevas al rector. Todo el ida y vuelta está en <a href="equipo.html">En equipo</a>.</p></details>
+      </div>
+    </div>
+
+    <div class="qgroup" id="psicorientacion" style="--c:var(--psi)">
+      <h2><span class="dot"></span>AulaOS Psicorientación</h2>
+      <div class="faq">
+        <details><summary>¿Puedo traer los estudiantes de mi programa anterior?</summary><p>Sí, si los guardaba en un archivo ESTUDIANTES.DBF: usa «Importar del programa anterior…» en Ajustes › General. Ves una vista previa y se puede deshacer.</p></details>
+        <details><summary>Un reporte quedó mal hecho</summary><p>Si solo hay que corregir datos, «Editar reporte». Si no debía existir, «Anular reporte» con su motivo: deja de contar en los informes.</p></details>
+        <details><summary>¿Cuándo hay que activar la ruta?</summary><p>En las situaciones tipo III, que requieren entidades externas. La remisión se crea en Remisiones, o desde el reporte de Disciplina con «Activar ruta (crear remisión)…».</p></details>
+      </div>
+    </div>
+
+    <div class="qgroup" id="rector" style="--c:var(--rec)">
+      <h2><span class="dot"></span>AulaOS Rector</h2>
+      <div class="faq">
+        <details><summary>El archivo del coordinador no abre</summary><p>El programa dice por qué. Lo más común: es de otra institución (revisa que los dos tengan el mismo NIT), de otro año escolar o ya lo abriste.</p></details>
+        <details><summary>¿Dónde pongo el NIT y los datos del encabezado?</summary><p>En Ajustes › Institución. Salen en el encabezado de convocatorias, actas, resoluciones, oficios e informes.</p></details>
+        <details><summary>Hay dos coordinadores. ¿Se mezclan sus asignaciones?</summary><p>No. El Rector guarda una asignación vigente por cada coordinación (sede, jornada y nivel), y cada coordinador recibe solo las observaciones de la suya.</p></details>
+        <details><summary>¿Cómo armo el reporte de novedades para la Secretaría?</summary><p>En Personal › Oficio a la Secretaría: eliges las fechas y el programa junta tus novedades y las ausencias que reportó el coordinador.</p></details>
+        <details><summary>¿Con cuánta anticipación me avisa Inicio?</summary><p>Lo eliges en Ajustes › Avisos, para los requerimientos y para los convenios.</p></details>
+      </div>
+    </div>
+
+    <div class="box nota" style="margin-top:40px"><b>¿No está tu pregunta?</b>Busca el tema en el índice alfabético del <a href="manual.html">manual</a>, o pulsa F1 en el programa: su ayuda tiene una sección de preguntas frecuentes propia.</div>
+
+  </div>
+</section>
+
+<footer class="band">
+  <div class="in">
+    <div class="ft">
+      <div><b>AulaOS para Windows</b><p>Creado por el Ing. Robert Carlos Martínez para los colegios de Colombia.</p></div>
+      <div><b>Programas</b><a href="docente.html">Docente</a><a href="coordinador.html">Coordinador</a><a href="psicorientacion.html">Psicorientación</a><a href="rector.html">Rector</a></div>
+      <div><b>Ayuda</b><a href="solicitar.html">Solicitar AulaOS</a><a href="instalar.html">Instalar</a><a href="manual.html">Manual</a><a href="preguntas.html">Preguntas</a><a href="datos.html">Tus datos</a><a href="equipo.html">En equipo</a></div>
+    </div>
+    <p class="sample">Las capturas son de los programas reales, con datos inventados.</p>
+  </div>
+</footer>
+
+</body>
+</html>

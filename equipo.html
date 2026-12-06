@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AulaOS en equipo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<!-- Texto de la Parte VI del manual -->
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="">AulaOS</a>
+    <nav aria-label="Secciones del sitio">
+      <a href="index.html#perfiles">Perfiles</a>
+      <a href="datos.html">Tus datos</a>
+      <a href="equipo.html" aria-current="page">En equipo</a>
+      <a href="instalar.html">Instalar</a>
+      <a href="manual.html">Manual</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a class="nav-cta" href="solicitar.html">Solicitar AulaOS</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band pg-hero">
+  <div class="in pg-top">
+    <div>
+      <h1>Coordinación y rectoría, trabajando en equipo</h1>
+      <p class="lead">AulaOS Coordinador y AulaOS Rector se pasan las ausencias de los docentes, la asignación académica y las observaciones del rector en archivos que llevas tú. Ningún programa cambia los datos del otro.</p>
+    </div>
+    <div class="box" style="--k:#fff;background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.25);margin-top:0"><b>La regla de oro</b>El coordinador decide y el rector observa. El rector consulta lo que llega y escribe observaciones; el coordinador las responde y, si las acepta, hace él mismo el cambio.</div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+
+    <div class="sec" id="archivos">
+      <h2>Tres archivos, y nada más</h2>
+      <p>Solo el Coordinador y el Rector se pasan archivos. AulaOS Docente y AulaOS Psicorientación trabajan por su cuenta.</p>
+      <div class="tbl"><table>
+        <thead><tr><th>Archivo</th><th>Lo hace</th><th>Qué lleva</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">.aulaos-ausencias</td><td><span class="dot" style="--c:var(--coo)"></span>El coordinador</td><td>Las ausencias de un rango de fechas, con cómo se cubrió cada clase, y sus respuestas a las observaciones sobre ausencias.</td></tr>
+          <tr><td class="mono">.aulaos-asignacion</td><td><span class="dot" style="--c:var(--coo)"></span>El coordinador</td><td>La carga académica, el horario y la atención a las familias de su coordinación, y sus respuestas sobre la carga y las clases.</td></tr>
+          <tr><td class="mono">.aulaos-observaciones</td><td><span class="dot" style="--c:var(--rec)"></span>El rector</td><td>Todas sus observaciones del año sobre ausencias, carga y clases, también las anuladas.</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+
+    <div class="sec" id="llevar">
+      <h2>Los llevas tú, como cualquier documento</h2>
+      <div class="cols c3">
+        <div class="card"><h3>Memoria USB</h3><p>Lo más sencillo si el coordinador y el rector trabajan en la misma sede.</p></div>
+        <div class="card"><h3>Correo institucional</h3><p>Se adjunta como cualquier archivo.</p></div>
+        <div class="card"><h3>Carpeta compartida</h3><p>Por ejemplo de OneDrive o Google Drive, si la institución la tiene.</p></div>
+      </div>
+      <div class="box cuidado"><b>Son documentos reservados</b>Llevan nombres y documentos de los docentes, y no tienen contraseña. No los dejes en computadores compartidos y bórralos de la memoria USB cuando ya se abrieron.</div>
+    </div>
+
+    <div class="sec" id="revisiones">
+      <h2>Antes de abrir un archivo, el programa lo revisa seis veces</h2>
+      <p>Si algo no cuadra, no lo abre y dice por qué, en español.</p>
+      <div class="checks">
+        <div><b>1. El tipo</b>¿es el archivo que va aquí?</div>
+        <div><b>2. La versión</b>¿la conoce este programa?</div>
+        <div><b>3. La huella</b>¿está intacto?</div>
+        <div><b>4. El NIT</b>¿es la misma institución?</div>
+        <div><b>5. El año</b>¿es el año escolar elegido?</div>
+        <div><b>6. ¿Es nuevo?</b>ni abierto ni más viejo</div>
+        <div><b>Vista previa</b>tú decides</div>
+      </div>
+      <div class="box nota"><b>El NIT, escrito de cualquier forma</b>No cuentan los puntos, los espacios, la palabra «NIT» ni el dígito de verificación: «NIT 900.123.456-7» y «900123456» son el mismo.</div>
+    </div>
+
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="in">
+
+    <div class="sec" id="ausencias">
+      <h2>El ida y vuelta de las ausencias, en seis pasos</h2>
+      <ol class="lane">
+        <li style="--c:var(--coo)"><small>Coordinador</small><b>Envía las ausencias</b><span>Docentes › Ausencias › «Enviar al rector…», con un rango de fechas. El programa propone el mes.</span></li>
+        <li class="r" style="--c:var(--rec)"><small>Rector</small><b>Abre y revisa</b><span>Personal › Ausencias del coordinador: vista previa, abrir y, si algo está mal, «Escribir observación».</span></li>
+        <li class="r" style="--c:var(--rec)"><small>Rector</small><b>Envía sus observaciones</b><span>«Guardar el archivo para el coordinador…». Cada archivo es un envío numerado: 1, 2, 3…</span></li>
+        <li style="--c:var(--coo)"><small>Coordinador</small><b>Responde y corrige</b><span>«Observaciones del rector…»: Aceptada o No aceptada, con nota. Si la acepta, corrige él mismo la ausencia.</span></li>
+        <li style="--c:var(--coo)"><small>Coordinador</small><b>Envía otra vez</b><span>Sus respuestas viajan en el siguiente archivo, junto con las ausencias corregidas.</span></li>
+        <li class="r" style="--c:var(--rec)"><small>Rector</small><b>Ve las respuestas</b><span>Cada observación muestra su respuesta y la nota del coordinador.</span></li>
+      </ol>
+      <div class="box nota"><b>Un buen ritmo</b>Que el coordinador envíe las ausencias cada mes, y el rector devuelva sus observaciones antes de preparar el oficio a la Secretaría. Así el oficio sale con las ausencias ya revisadas.</div>
+    </div>
+
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+
+    <div class="sec" id="asignacion">
+      <h2>La asignación académica, por versiones</h2>
+      <div class="cols">
+        <div>
+          <p>Una institución puede tener varios coordinadores: por sede, por jornada o por nivel. Cada coordinación envía su asignación, y el Rector guarda una versión vigente de cada una.</p>
+          <ul style="margin-top:16px;padding-left:22px">
+            <li>Cada envío es una versión nueva, con su número en el nombre del archivo.</li>
+            <li>Una versión igual o más vieja que la vigente no se abre; las anteriores quedan en el historial.</li>
+            <li>El rector observa una fila de la carga o una clase del horario, en el mismo archivo de observaciones.</li>
+            <li>Si el horario se rehace, la observación sobre una clase que ya no existe lo dice, con su resumen.</li>
+          </ul>
+        </div>
+        <div class="card" style="--c:var(--rec)">
+          <h3>Lo que necesita el coordinador para enviar</h3>
+          <p>El NIT en el encabezado del acta, la carga académica y al menos una clase en el horario. Los avisos, como docentes sin horario de atención, no impiden enviar. Para publicarla a los padres, el rector sí necesita el horario de atención de todos.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec" id="perdido">
+      <h2>Si se pierde un archivo, no pasa nada grave</h2>
+      <p>El archivo de observaciones lleva todas las del año, y el de ausencias todas las respuestas del coordinador. Basta con exportar otra vez: el siguiente archivo lo trae todo, y lo que ya estaba no se repite.</p>
+      <div class="cta"><a class="btn solid" href="coordinador.html">AulaOS Coordinador</a><a class="btn solid" style="background:var(--rec)" href="rector.html">AulaOS Rector</a></div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="band">
+  <div class="in">
+    <div class="ft">
+      <div><b>AulaOS para Windows</b><p>Creado por el Ing. Robert Carlos Martínez para los colegios de Colombia.</p></div>
+      <div><b>Programas</b><a href="docente.html">Docente</a><a href="coordinador.html">Coordinador</a><a href="psicorientacion.html">Psicorientación</a><a href="rector.html">Rector</a></div>
+      <div><b>Ayuda</b><a href="solicitar.html">Solicitar AulaOS</a><a href="instalar.html">Instalar</a><a href="manual.html">Manual</a><a href="preguntas.html">Preguntas</a><a href="datos.html">Tus datos</a><a href="equipo.html">En equipo</a></div>
+    </div>
+    <p class="sample">Las capturas son de los programas reales, con datos inventados.</p>
+  </div>
+</footer>
+
+</body>
+</html>
