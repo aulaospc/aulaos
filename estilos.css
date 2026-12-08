@@ -5,7 +5,7 @@
    TYPE   Segoe UI, la de Windows y de los programas (Noto Sans de respaldo)
    Las páginas de perfil usan las clases de la segunda mitad (desde «Página de perfil»). */
 
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1328);--ink:light-dark(#111a2e,#e9eefb);--soft:light-dark(#4a5670,#a9b4cc);--line:light-dark(#dde3ee,#24304d);--panel:light-dark(#f3f6fb,#111c38);--navy:#13306B;--navy2:light-dark(#0d2352,#070e22);--doc:#1F6FE5;--coo:#7A4FD8;--psi:#0F9D8A;--rec:#C96A00;--c:var(--navy)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1328);--ink:light-dark(#111a2e,#e9eefb);--soft:light-dark(#4a5670,#a9b4cc);--line:light-dark(#dde3ee,#24304d);--panel:light-dark(#f3f6fb,#111c38);--navy:#13306B;--navy2:light-dark(#0d2352,#070e22);--doc:#1F6FE5;--coo:#119075;--psi:#8342D8;--rec:#B5254A;--c:var(--navy)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -187,7 +187,7 @@ footer a:hover{color:#fff}
 .box{margin-top:18px;border:1px solid var(--line);border-left:5px solid var(--k);border-radius:8px;background:color-mix(in srgb,var(--k) 8%,var(--bg));padding:12px 16px;font-size:15px}
 .box b{display:block;margin-bottom:2px}
 .box.nota{--k:#1F6FE5}
-.box.importante{--k:#C96A00}
+.box.importante{--k:#B5254A}
 .box.cuidado{--k:#d33a2c}
 .box.norma{--k:#6b7486}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:8px;vertical-align:baseline}
@@ -242,3 +242,8 @@ footer a:hover{color:#fff}
 .err{color:#d33a2c;font-weight:600;font-size:15px}
 .form .btn{justify-self:start;border:0}
 @media(max-width:820px){.bar nav a.nav-cta{display:none}}
+
+/* 08/12/2026: el ícono de cada programa, con su color y su nombre */
+.pf .hd{position:relative;padding-right:76px}
+.pf .hd .hd-icono{position:absolute;right:16px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:10px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.p-hero .p-icono{display:block;width:72px;height:72px;border-radius:16px;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.25);margin-bottom:18px}
