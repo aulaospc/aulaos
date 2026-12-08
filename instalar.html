@@ -36,7 +36,7 @@
         <a class="btn ghost" href="#avisos">Si Windows avisa</a>
       </div>
     </div>
-    <div class="req"><span>Windows 10 (1809 o posterior) o Windows 11</span><span>64 bits</span><span>Unos 260 MB por programa</span><span>Sin permisos de administrador</span><span>Windows Hello: PIN, huella o rostro</span></div>
+    <div class="req"><span>Windows 10 (1809 o posterior) o Windows 11</span><span>64 bits</span><span>Unos 260 MB por programa</span><span>Sin permisos de administrador</span><span>Windows Hello (opcional): PIN, huella o rostro</span></div>
   </div>
 </section>
 
@@ -64,7 +64,7 @@
         </ol>
         <img class="shot" src="img/instalador-bienvenida.png" alt="La bienvenida del instalador único de AulaOS">
       </div>
-      <div class="box importante"><b>Un perfil cada vez</b>El instalador único instala un solo programa. Si necesitas otro, ábrelo de nuevo y elige el otro perfil. Si la instalación no termina, cada programa tiene también su instalador propio, por ejemplo <span class="mono">AulaOS Rector 1.1 - Instalador.exe</span>.</div>
+      <div class="box importante"><b>Un perfil cada vez</b>El instalador único instala un solo programa. Si necesitas otro, ábrelo de nuevo y elige el otro perfil. Si la instalación no termina, cada programa tiene también su instalador propio, por ejemplo <span class="mono">AulaOS Rector 1.2 - Instalador.exe</span>.</div>
     </div>
 
     <div class="sec" id="donde">
@@ -123,25 +123,27 @@
 
     <div class="sec" id="desinstalar">
       <h2>Desinstalar</h2>
-      <p>En la Configuración de Windows, entra en Aplicaciones › Aplicaciones instaladas, busca el programa por su nombre y versión (por ejemplo, «AulaOS Rector 1.1») y elige «Desinstalar». Tu carpeta de datos se queda donde estaba.</p>
+      <p>En la Configuración de Windows, entra en Aplicaciones › Aplicaciones instaladas, busca el programa por su nombre y versión (por ejemplo, «AulaOS Rector 1.2») y elige «Desinstalar». Tu carpeta de datos se queda donde estaba.</p>
     </div>
 
     <div class="sec" id="versiones">
       <h2>Versiones actuales</h2>
-      <p>El instalador único del 06/12/2026 trae estas versiones. En Windows, el nombre de cada programa lleva su versión.</p>
+      <p>El instalador único del 08/12/2026 trae estas versiones. En Windows, el nombre de cada programa lleva su versión.</p>
       <div class="tbl"><table class="stack">
         <thead><tr><th>Programa</th><th>Versión</th><th>Fecha</th><th>Qué trajo</th></tr></thead>
         <tbody>
-          <tr><td><span class="dot" style="--c:var(--doc)"></span>Docente</td><td>1.8</td><td>06/12/2026</td><td>Licencia de AulaOS: 3 días de prueba, activación con clave y modo solo ver.</td></tr>
-          <tr><td><span class="dot" style="--c:var(--coo)"></span>Coordinador</td><td>1.4</td><td>06/12/2026</td><td>Licencia de AulaOS: 3 días de prueba, activación con clave y modo solo ver.</td></tr>
-          <tr><td><span class="dot" style="--c:var(--psi)"></span>Psicorientación</td><td>1.1</td><td>06/12/2026</td><td>Licencia de AulaOS: 3 días de prueba, activación con clave y modo solo ver.</td></tr>
-          <tr><td><span class="dot" style="--c:var(--rec)"></span>Rector</td><td>1.1</td><td>06/12/2026</td><td>Licencia de AulaOS: 3 días de prueba, activación con clave y modo solo ver.</td></tr>
+          <tr><td><span class="dot" style="--c:var(--doc)"></span>Docente</td><td>1.10</td><td>08/12/2026</td><td>Windows Hello opcional: viene apagado y se enciende en Ajustes. Quien lo tenía encendido lo encuentra apagado, con un aviso la primera vez.</td></tr>
+          <tr><td><span class="dot" style="--c:var(--coo)"></span>Coordinador</td><td>1.6</td><td>08/12/2026</td><td>Windows Hello opcional: viene apagado y se enciende en Ajustes. Quien lo tenía encendido lo encuentra apagado, con un aviso la primera vez.</td></tr>
+          <tr><td><span class="dot" style="--c:var(--psi)"></span>Psicorientación</td><td>1.2</td><td>08/12/2026</td><td>Windows Hello opcional: viene apagado y se enciende en Ajustes. Quien lo tenía encendido lo encuentra apagado, con un aviso la primera vez.</td></tr>
+          <tr><td><span class="dot" style="--c:var(--rec)"></span>Rector</td><td>1.2</td><td>08/12/2026</td><td>Windows Hello opcional: el interruptor «Pedir Windows Hello al abrir» en Ajustes, apagado de entrada.</td></tr>
         </tbody>
       </table></div>
       <details style="margin-top:16px"><summary>Todas las versiones anteriores</summary>
         <div class="tbl" style="margin-bottom:16px"><table class="stack">
           <thead><tr><th>Programa</th><th>Versión</th><th>Fecha</th><th>Qué trajo</th></tr></thead>
           <tbody>
+            <tr><td>Docente</td><td>1.9</td><td>07/12/2026</td><td>El año escolar, centrado en el selector.</td></tr>
+            <tr><td>Docente</td><td>1.8</td><td>06/12/2026</td><td>Licencia de AulaOS: 3 días de prueba, activación con clave y modo solo ver.</td></tr>
             <tr><td>Docente</td><td>1.7</td><td>05/12/2026</td><td>El Planeador queda en solo lectura al terminar el año; «Próximos eventos» de Inicio en columnas por día; la agenda por horas de la semana institucional.</td></tr>
             <tr><td>Docente</td><td>1.6</td><td>01/12/2026</td><td>El programa pasa a llamarse «AulaOS Docente». «Pedir Windows Hello» en Ajustes.</td></tr>
             <tr><td>Docente</td><td>1.5</td><td>01/12/2026</td><td>Borrar un año escolar; ocultar la Autoevaluación desde Ajustes.</td></tr>
@@ -151,13 +153,17 @@
             <tr><td>Docente</td><td>1.1</td><td>25/11/2026</td><td>Nivelación: la nota Niv, su asistencia y su lugar en Notas y en los Excel.</td></tr>
             <tr><td>Docente</td><td>1.0</td><td>20/11/2026</td><td>La primera versión final.</td></tr>
             <tr><td>Coordinador</td><td>1.3</td><td>05/12/2026</td><td>El intercambio con AulaOS Rector: enviar las ausencias y la asignación, y responder las observaciones del rector.</td></tr>
+            <tr><td>Coordinador</td><td>1.5</td><td>07/12/2026</td><td>El año escolar, centrado en el selector.</td></tr>
+            <tr><td>Coordinador</td><td>1.4</td><td>06/12/2026</td><td>Licencia de AulaOS: 3 días de prueba, activación con clave y modo solo ver.</td></tr>
             <tr><td>Coordinador</td><td>1.2</td><td>01/12/2026</td><td>«Pedir Windows Hello al abrir» en Ajustes.</td></tr>
             <tr><td>Coordinador</td><td>1.1</td><td>30/11/2026</td><td>La Autoevaluación institucional; la historia fija de las ausencias.</td></tr>
             <tr><td>Coordinador</td><td>1.0</td><td>25/11/2026</td><td>La primera versión final.</td></tr>
+            <tr><td>Psicorientación</td><td>1.1</td><td>06/12/2026</td><td>Licencia de AulaOS: 3 días de prueba, activación con clave y modo solo ver.</td></tr>
             <tr><td>Psicorientación</td><td>1.0.4</td><td>01/12/2026</td><td>«Pedir Windows Hello al abrir» en Ajustes.</td></tr>
             <tr><td>Psicorientación</td><td>1.0.3</td><td>28/11/2026</td><td>Retoques de pantalla en Inicio, Informes y Ajustes.</td></tr>
             <tr><td>Psicorientación</td><td>1.0.2</td><td>24/11/2026</td><td>La ventana abre maximizada; la lista «Entidad» de Remisiones vuelve a dejar elegir.</td></tr>
             <tr><td>Psicorientación</td><td>1.0</td><td>20/11/2026</td><td>La primera versión final.</td></tr>
+            <tr><td>Rector</td><td>1.1</td><td>06/12/2026</td><td>Licencia de AulaOS: 3 días de prueba, activación con clave y modo solo ver.</td></tr>
             <tr><td>Rector</td><td>1.0</td><td>05/12/2026</td><td>La primera versión, con el intercambio con AulaOS Coordinador desde el comienzo.</td></tr>
           </tbody>
         </table></div>
