@@ -6,7 +6,7 @@
 <title>Solicitar AulaOS</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="estilos.css?v=20261208">
+<link rel="stylesheet" href="estilos.css?v=20261208b">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="img/icono-web-192.png">
 <link rel="apple-touch-icon" href="img/icono-web-180.png">
@@ -33,7 +33,7 @@
   <div class="in pg-top">
     <div>
       <h1>Solicitar AulaOS</h1>
-      <p class="lead">AulaOS se adquiere por licencia. Deja tu correo y el autor te escribe con el instalador, el manual y las condiciones de la licencia.</p>
+      <p class="lead">AulaOS se adquiere por licencia. Deja tu correo y AulaOS te escribe con el instalador, el manual y las condiciones de la licencia.</p>
     </div>
     <div class="req"><span>Los cuatro programas</span><span>Instalador único</span><span>Manual de 262 páginas</span></div>
   </div>
@@ -56,11 +56,12 @@
         <h3>Qué pasa después</h3>
         <ol class="seven" style="margin-top:12px">
           <li><div><b>Recibimos tu solicitud</b><span>Solo con tu correo.</span></div></li>
-          <li><div><b>El autor te escribe</b><span>Al correo que dejaste, con las condiciones de la licencia.</span></div></li>
+          <li><div><b>AulaOS te escribe</b><span>Al correo que dejaste, con las condiciones de la licencia.</span></div></li>
           <li><div><b>Instalas</b><span>Con el instalador único y el manual. Mira antes <a href="instalar.html">Instalar</a>.</span></div></li>
         </ol>
       </div>
       <div class="box norma" id="datos-personales"><b>Tu correo</b>Se usa solo para responder tu solicitud y enviarte información de AulaOS. No se vende ni se comparte. Si quieres que se borre, respóndelo en el mismo correo.</div>
+      <div class="box norma" id="acuerdo"><b>Acuerdo de licencia</b>AulaOS se usa con licencia. Antes de instalar, el instalador te pide aceptar el <a href="licencia.html">acuerdo de licencia</a>: léelo antes de adquirirla.</div>
     </div>
 
   </div>
@@ -85,7 +86,7 @@
     }
     const datos = new FormData(f);
     fetch(f.dataset.destino, { method: 'POST', body: datos, headers: { Accept: 'application/json' } })
-      .then(r => { if (!r.ok) throw new Error(); estado.className = 'box nota'; estado.innerHTML = '<b>Solicitud enviada</b>Gracias. El autor te escribirá al correo que dejaste.'; estado.hidden = false; f.reset(); })
+      .then(r => { if (!r.ok) throw new Error(); estado.className = 'box nota'; estado.innerHTML = '<b>Solicitud enviada</b>Gracias. AulaOS te escribirá al correo que dejaste.'; estado.hidden = false; f.reset(); })
       .catch(() => { estado.className = 'box cuidado'; estado.innerHTML = '<b>No se pudo enviar</b>Revisa tu conexión a internet e inténtalo otra vez.'; estado.hidden = false; });
   });
 }
@@ -94,9 +95,9 @@
 <footer class="band">
   <div class="in">
     <div class="ft">
-      <div><b>AulaOS para Windows</b><p>Creado por el Ing. Robert Carlos Martínez para los colegios de Colombia.</p></div>
+      <div><b>AulaOS para Windows</b><p>Programas de gestión escolar para los colegios de Colombia.</p></div>
       <div><b>Programas</b><a href="docente.html">Docente</a><a href="coordinador.html">Coordinador</a><a href="psicorientacion.html">Psicorientación</a><a href="rector.html">Rector</a></div>
-      <div><b>Ayuda</b><a href="solicitar.html">Solicitar AulaOS</a><a href="instalar.html">Instalar</a><a href="manual.html">Manual</a><a href="preguntas.html">Preguntas</a><a href="datos.html">Tus datos</a><a href="equipo.html">En equipo</a></div>
+      <div><b>Ayuda</b><a href="solicitar.html">Solicitar AulaOS</a><a href="instalar.html">Instalar</a><a href="manual.html">Manual</a><a href="preguntas.html">Preguntas</a><a href="datos.html">Tus datos</a><a href="equipo.html">En equipo</a><a href="licencia.html">Acuerdo de licencia</a></div>
     </div>
     <p class="sample">Las capturas son de los programas reales, con datos inventados.</p>
   </div>
