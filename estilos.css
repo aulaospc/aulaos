@@ -75,7 +75,7 @@ details p{padding-bottom:16px;color:var(--soft);font-size:15px}
 
 /* pie */
 footer{background:var(--navy2);color:#c4d0ee;font-size:15px}
-.ft{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+.ft{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr));gap:32px}
 footer b{color:#fff;display:block;margin-bottom:8px}
 footer a{display:block;text-decoration:none;padding:3px 0}
 footer a:hover{color:#fff}
