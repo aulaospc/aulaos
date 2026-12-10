@@ -46,7 +46,8 @@
       <h2>Tu correo</h2>
       <p>Solo te pedimos el correo, para responderte. Nada más.</p>
       <div class="f"><label for="f-correo">Correo electrónico</label><input id="f-correo" name="correo" type="email" autocomplete="email" required></div>
-      <p class="err" id="f-err" role="alert" hidden></p>
+      <label class="chk legal"><input id="f-autoriza" name="autorizacion" type="checkbox" value="Autorizo el tratamiento de mis datos según la Política de tratamiento de datos personales de AulaOS" required><span>Autorizo a AulaOS a tratar mi correo según la <a href="privacidad.html">Política de tratamiento de datos personales</a>.</span></label>
+<p class="err" id="f-err" role="alert" hidden></p>
       <button class="btn solid" type="submit">Enviar solicitud</button>
       <div class="box importante" id="f-estado" role="status" hidden></div>
     </form>
@@ -60,7 +61,7 @@
           <li><div><b>Instalas</b><span>Con el instalador único y el manual. Mira antes <a href="instalar.html">Instalar</a>.</span></div></li>
         </ol>
       </div>
-      <div class="box norma" id="datos-personales"><b>Tu correo</b>Se usa solo para responder tu solicitud y enviarte información de AulaOS. No se vende ni se comparte. Si quieres que se borre, respóndelo en el mismo correo.</div>
+      <div class="box norma" id="datos-personales"><b>Tu correo</b>Se usa solo para responder tu solicitud y enviarte información de AulaOS. No se vende ni se comparte. Si quieres verlo, corregirlo o que se borre, escribe a aulaospc@gmail.com. Más en la <a href="privacidad.html">política de tratamiento de datos</a>.</div>
       <div class="box norma" id="acuerdo"><b>Acuerdo de licencia</b>AulaOS se usa con licencia. Antes de instalar, el instalador te pide aceptar el <a href="licencia.html">acuerdo de licencia</a>: léelo antes de adquirirla.</div>
     </div>
 
@@ -77,7 +78,8 @@
     estado.hidden = true;
     const falta = [];
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.correo.value.trim())) falta.push('un correo válido');
-    if (falta.length) { err.textContent = 'Escribe ' + falta.join(', ') + '.'; err.hidden = false; return; }
+    const sinAutorizar = !f.autorizacion.checked;
+    if (falta.length || sinAutorizar) { err.textContent = falta.length ? ('Escribe ' + falta.join(', ') + (sinAutorizar ? ' y marca la casilla de autorización.' : '.')) : 'Marca la casilla de autorización.'; err.hidden = false; return; }
     err.hidden = true;
     if (!f.dataset.destino) {
       estado.innerHTML = '<b>Tu solicitud no se envió</b>Este formulario todavía no está conectado. Se conecta cuando el sitio se publique en internet.';
@@ -97,7 +99,7 @@
     <div class="ft">
       <div><b>AulaOS para Windows</b><p>Programas de gestión escolar para los colegios de Colombia.</p></div>
       <div><b>Programas</b><a href="docente.html">Docente</a><a href="coordinador.html">Coordinador</a><a href="psicorientacion.html">Psicorientación</a><a href="rector.html">Rector</a></div>
-      <div><b>Ayuda</b><a href="solicitar.html">Solicitar AulaOS</a><a href="instalar.html">Instalar</a><a href="manual.html">Manual</a><a href="preguntas.html">Preguntas</a><a href="datos.html">Tus datos</a><a href="equipo.html">En equipo</a><a href="licencia.html">Acuerdo de licencia</a></div>
+      <div><b>Ayuda</b><a href="solicitar.html">Solicitar AulaOS</a><a href="instalar.html">Instalar</a><a href="manual.html">Manual</a><a href="preguntas.html">Preguntas</a><a href="datos.html">Tus datos</a><a href="equipo.html">En equipo</a><a href="licencia.html">Acuerdo de licencia</a><a href="privacidad.html">Tratamiento de datos</a></div>
     </div>
     <p class="sample">Las capturas son de los programas reales, con datos inventados.</p>
   </div>
