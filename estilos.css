@@ -268,3 +268,18 @@ footer a:hover{color:#fff}
 .acuerdo-caja p:last-child{margin-bottom:0}
 .acuerdo h2{scroll-margin-top:90px}
 @media (max-width:900px){.acuerdo-grid{grid-template-columns:minmax(0,1fr);gap:28px}.acuerdo-lado{position:static}.acuerdo-indice{display:none}}
+/* Guía rápida y video corto de cada programa */
+.corto{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:center}
+.corto-kick{margin:0 0 6px;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+:root[data-theme=dark] .corto-kick{color:color-mix(in srgb,var(--c) 60%,#fff)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .corto-kick{color:color-mix(in srgb,var(--c) 60%,#fff)}}
+.guia-pdf{display:inline-flex;align-items:center;gap:18px;margin-top:22px;padding:14px 22px 14px 14px;border:1px solid var(--line);border-left:6px solid var(--c);border-radius:12px;background:var(--bg);text-decoration:none;color:var(--ink)}
+.guia-pdf:hover{border-color:var(--c)}
+.guia-pdf:focus-visible{outline:3px solid #9cc2ff;outline-offset:3px}
+.guia-pdf img{width:92px;height:auto;border-radius:4px;box-shadow:0 4px 14px rgba(10,25,60,.18)}
+.guia-pdf b{display:block;font-size:18px}
+.guia-pdf small{color:var(--soft);font-size:14px}
+.vertical{margin:0}
+.vertical video{display:block;width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;box-shadow:0 14px 36px rgba(10,25,60,.25)}
+.vertical figcaption{margin-top:10px;font-size:14px;color:var(--soft);text-align:center}
+@media(max-width:820px){.corto{grid-template-columns:minmax(0,1fr);gap:32px}.vertical{max-width:320px;margin-inline:auto}}
