@@ -2,27 +2,51 @@
     "actualizado":  "15/12/2026",
     "programas":  {
                       "Docente":  {
-                                      "version":  "1.13",
+                                      "version":  "1.14",
                                       "fecha":  "15/12/2026",
-                                      "novedades":  "«Reportar un problema» en Ajustes: abre el correo con el reporte listo."
+                                      "novedades":  "Novedades al actualizar: la primera vez que abres una versión nueva te muestra lo que trae; también en Ajustes, «Ver las novedades…»."
                                   },
                       "Coordinador":  {
-                                          "version":  "1.9",
+                                          "version":  "1.10",
                                           "fecha":  "15/12/2026",
-                                          "novedades":  "«Reportar un problema» en Ajustes: abre el correo con el reporte listo."
+                                          "novedades":  "Novedades al actualizar: la primera vez que abres una versión nueva te muestra lo que trae; también en Ajustes, «Ver las novedades…»."
                                       },
                       "Psicorientacion":  {
-                                              "version":  "1.5",
+                                              "version":  "1.6",
                                               "fecha":  "15/12/2026",
-                                              "novedades":  "«Reportar un problema» en Ajustes: abre el correo con el reporte listo."
+                                              "novedades":  "Novedades al actualizar: la primera vez que abres una versión nueva te muestra lo que trae; también en Ajustes, «Ver las novedades…»."
                                           },
                       "Rector":  {
-                                     "version":  "1.5",
+                                     "version":  "1.6",
                                      "fecha":  "15/12/2026",
-                                     "novedades":  "«Reportar un problema» en Ajustes: abre el correo con el reporte listo."
+                                     "novedades":  "Novedades al actualizar: la primera vez que abres una versión nueva te muestra lo que trae; también en Ajustes, «Ver las novedades…»."
                                  }
                   },
     "historial":  [
+                      {
+                          "programa":  "Rector",
+                          "version":  "1.5",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "«Reportar un problema» en Ajustes: abre el correo con el reporte listo."
+                      },
+                      {
+                          "programa":  "Psicorientacion",
+                          "version":  "1.5",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "«Reportar un problema» en Ajustes: abre el correo con el reporte listo."
+                      },
+                      {
+                          "programa":  "Coordinador",
+                          "version":  "1.9",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "«Reportar un problema» en Ajustes: abre el correo con el reporte listo."
+                      },
+                      {
+                          "programa":  "Docente",
+                          "version":  "1.13",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "«Reportar un problema» en Ajustes: abre el correo con el reporte listo."
+                      },
                       {
                           "programa":  "Rector",
                           "version":  "1.4",
