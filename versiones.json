@@ -2,27 +2,51 @@
     "actualizado":  "15/12/2026",
     "programas":  {
                       "Docente":  {
-                                      "version":  "1.12",
+                                      "version":  "1.13",
                                       "fecha":  "15/12/2026",
-                                      "novedades":  "Aviso de versión nueva: Ajustes dice cuándo hay una versión más nueva, que recibes con tu próxima renovación."
+                                      "novedades":  "«Reportar un problema» en Ajustes: abre el correo con el reporte listo."
                                   },
                       "Coordinador":  {
-                                          "version":  "1.8",
+                                          "version":  "1.9",
                                           "fecha":  "15/12/2026",
-                                          "novedades":  "Aviso de versión nueva: Ajustes dice cuándo hay una versión más nueva, que recibes con tu próxima renovación."
+                                          "novedades":  "«Reportar un problema» en Ajustes: abre el correo con el reporte listo."
                                       },
                       "Psicorientacion":  {
-                                              "version":  "1.4",
+                                              "version":  "1.5",
                                               "fecha":  "15/12/2026",
-                                              "novedades":  "Aviso de versión nueva: Ajustes dice cuándo hay una versión más nueva, que recibes con tu próxima renovación."
+                                              "novedades":  "«Reportar un problema» en Ajustes: abre el correo con el reporte listo."
                                           },
                       "Rector":  {
-                                     "version":  "1.4",
+                                     "version":  "1.5",
                                      "fecha":  "15/12/2026",
-                                     "novedades":  "Aviso de versión nueva: Ajustes dice cuándo hay una versión más nueva, que recibes con tu próxima renovación."
+                                     "novedades":  "«Reportar un problema» en Ajustes: abre el correo con el reporte listo."
                                  }
                   },
     "historial":  [
+                      {
+                          "programa":  "Rector",
+                          "version":  "1.4",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "Aviso de versión nueva: Ajustes dice cuándo hay una versión más nueva, que recibes con tu próxima renovación."
+                      },
+                      {
+                          "programa":  "Psicorientacion",
+                          "version":  "1.4",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "Aviso de versión nueva: Ajustes dice cuándo hay una versión más nueva, que recibes con tu próxima renovación."
+                      },
+                      {
+                          "programa":  "Coordinador",
+                          "version":  "1.8",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "Aviso de versión nueva: Ajustes dice cuándo hay una versión más nueva, que recibes con tu próxima renovación."
+                      },
+                      {
+                          "programa":  "Docente",
+                          "version":  "1.12",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "Aviso de versión nueva: Ajustes dice cuándo hay una versión más nueva, que recibes con tu próxima renovación."
+                      },
                       {
                           "programa":  "Rector",
                           "version":  "1.3",
