@@ -7,22 +7,40 @@
                                       "novedades":  "Novedades al actualizar: la primera vez que abres una versión nueva te muestra lo que trae; también en Ajustes, «Ver las novedades…»."
                                   },
                       "Coordinador":  {
-                                          "version":  "1.10",
+                                          "version":  "1.11",
                                           "fecha":  "15/12/2026",
-                                          "novedades":  "Novedades al actualizar: la primera vez que abres una versión nueva te muestra lo que trae; también en Ajustes, «Ver las novedades…»."
+                                          "novedades":  "Recordatorio de la copia: si pasan más de 7 días sin guardar una copia en tu memoria, Inicio te lo recuerda."
                                       },
                       "Psicorientacion":  {
-                                              "version":  "1.6",
+                                              "version":  "1.7",
                                               "fecha":  "15/12/2026",
-                                              "novedades":  "Novedades al actualizar: la primera vez que abres una versión nueva te muestra lo que trae; también en Ajustes, «Ver las novedades…»."
+                                              "novedades":  "Recordatorio de la copia: si pasan más de 7 días sin guardar una copia en tu memoria, Inicio te lo recuerda."
                                           },
                       "Rector":  {
-                                     "version":  "1.6",
+                                     "version":  "1.7",
                                      "fecha":  "15/12/2026",
-                                     "novedades":  "Novedades al actualizar: la primera vez que abres una versión nueva te muestra lo que trae; también en Ajustes, «Ver las novedades…»."
+                                     "novedades":  "Recordatorio de la copia: si pasan más de 7 días sin guardar una copia en tu memoria, Inicio te lo recuerda."
                                  }
                   },
     "historial":  [
+                      {
+                          "programa":  "Rector",
+                          "version":  "1.6",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "Novedades al actualizar: la primera vez que abres una versión nueva te muestra lo que trae; también en Ajustes, «Ver las novedades…»."
+                      },
+                      {
+                          "programa":  "Psicorientacion",
+                          "version":  "1.6",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "Novedades al actualizar: la primera vez que abres una versión nueva te muestra lo que trae; también en Ajustes, «Ver las novedades…»."
+                      },
+                      {
+                          "programa":  "Coordinador",
+                          "version":  "1.10",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "Novedades al actualizar: la primera vez que abres una versión nueva te muestra lo que trae; también en Ajustes, «Ver las novedades…»."
+                      },
                       {
                           "programa":  "Rector",
                           "version":  "1.5",
