@@ -2,27 +2,51 @@
     "actualizado":  "15/12/2026",
     "programas":  {
                       "Docente":  {
-                                      "version":  "1.14",
+                                      "version":  "1.15",
                                       "fecha":  "15/12/2026",
-                                      "novedades":  "Novedades al actualizar: la primera vez que abres una versión nueva te muestra lo que trae; también en Ajustes, «Ver las novedades…»."
+                                      "novedades":  "Registro de errores: si algo falla, el programa lo anota (sin datos de estudiantes) y «Reportar un problema» lo lleva en el correo."
                                   },
                       "Coordinador":  {
-                                          "version":  "1.11",
+                                          "version":  "1.12",
                                           "fecha":  "15/12/2026",
-                                          "novedades":  "Recordatorio de la copia: si pasan más de 7 días sin guardar una copia en tu memoria, Inicio te lo recuerda."
+                                          "novedades":  "Registro de errores: si algo falla, el programa lo anota (sin datos de estudiantes) y «Reportar un problema» lo lleva en el correo."
                                       },
                       "Psicorientacion":  {
-                                              "version":  "1.7",
+                                              "version":  "1.8",
                                               "fecha":  "15/12/2026",
-                                              "novedades":  "Recordatorio de la copia: si pasan más de 7 días sin guardar una copia en tu memoria, Inicio te lo recuerda."
+                                              "novedades":  "Registro de errores: si algo falla, el programa lo anota (sin datos de estudiantes) y «Reportar un problema» lo lleva en el correo."
                                           },
                       "Rector":  {
-                                     "version":  "1.7",
+                                     "version":  "1.8",
                                      "fecha":  "15/12/2026",
-                                     "novedades":  "Recordatorio de la copia: si pasan más de 7 días sin guardar una copia en tu memoria, Inicio te lo recuerda."
+                                     "novedades":  "Registro de errores: si algo falla, el programa lo anota (sin datos de estudiantes) y «Reportar un problema» lo lleva en el correo."
                                  }
                   },
     "historial":  [
+                      {
+                          "programa":  "Rector",
+                          "version":  "1.7",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "Recordatorio de la copia: si pasan más de 7 días sin guardar una copia en tu memoria, Inicio te lo recuerda."
+                      },
+                      {
+                          "programa":  "Psicorientacion",
+                          "version":  "1.7",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "Recordatorio de la copia: si pasan más de 7 días sin guardar una copia en tu memoria, Inicio te lo recuerda."
+                      },
+                      {
+                          "programa":  "Coordinador",
+                          "version":  "1.11",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "Recordatorio de la copia: si pasan más de 7 días sin guardar una copia en tu memoria, Inicio te lo recuerda."
+                      },
+                      {
+                          "programa":  "Docente",
+                          "version":  "1.14",
+                          "fecha":  "15/12/2026",
+                          "novedades":  "Novedades al actualizar: la primera vez que abres una versión nueva te muestra lo que trae; también en Ajustes, «Ver las novedades…»."
+                      },
                       {
                           "programa":  "Rector",
                           "version":  "1.6",
